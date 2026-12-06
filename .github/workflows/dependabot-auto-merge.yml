@@ -37,7 +37,12 @@ jobs:
     runs-on: ubuntu-latest
     # Ouverte ET poussée par Dependabot. Si quelqu'un d'autre pousse sur la
     # branche, c'est à lui de décider de la suite.
-    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.actor == 'dependabot[bot]'
+    # zizmor (bot-conditions) juge `github.actor` usurpable : il désigne le
+    # dernier acteur, pas l'auteur de la PR, et seul il ne prouverait rien. Ici
+    # l'auteur est vérifié par `pull_request.user.login`, le contrôle que
+    # zizmor recommande ; `github.actor` s'y ajoute par un ET et ne fait que
+    # restreindre la condition.
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.actor == 'dependabot[bot]' # zizmor: ignore[bot-conditions]
     permissions:
       contents: write
       pull-requests: write
