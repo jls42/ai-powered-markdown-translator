@@ -88,9 +88,9 @@ GEMINI_HTTP_OPTIONS = genai_types.HttpOptions(
 # coupée par un 504 au bout de 298 s, puis une relance réussie.
 #
 # Un filtre plutôt qu'un handler : ajouter un handler à ce journal priverait
-# ses avertissements du handler de dernier recours de Python, et l'avis « Both
-# GOOGLE_API_KEY and GEMINI_API_KEY are set » disparaîtrait. Le filtre laisse
-# passer exactement ce que le niveau d'avant laissait passer.
+# ses avertissements du handler de dernier recours de Python, et ils
+# disparaîtraient. Le filtre laisse passer exactement ce que le niveau d'avant
+# laissait passer.
 #
 # Le motif suit le message de `tenacity.before_sleep_log` ; s'il change, le
 # test de la relance d'un 503 échoue au lieu de laisser l'avis s'éteindre.
@@ -222,8 +222,18 @@ def _init_gemini_client(args):
     # Accepte GOOGLE_API_KEY et GEMINI_API_KEY (convention AI Studio). Le SDK
     # google-genai lirait GOOGLE_API_KEY tout seul, mais on la passe
     # explicitement pour conserver la garde sur la valeur placeholder.
-    api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY") or DEFAULT_GEMINI_API_KEY
+    google_key = os.getenv("GOOGLE_API_KEY")
+    gemini_key = os.getenv("GEMINI_API_KEY")
+    api_key = google_key or gemini_key or DEFAULT_GEMINI_API_KEY
     if not api_key or api_key == DEFAULT_GEMINI_API_KEY:
         raise ValueError(_missing_key_message("Gemini", ["GOOGLE_API_KEY", "GEMINI_API_KEY"]))
+    # Une clé passée explicitement, le SDK ne signale plus le choix entre les
+    # deux variables depuis google-genai 3.7.0 : aipmt le signale lui-même.
+    if google_key and gemini_key:
+        print(
+            "⚠ Gemini : GOOGLE_API_KEY et GEMINI_API_KEY sont toutes deux définies, "
+            "GOOGLE_API_KEY est utilisée",
+            file=sys.stderr,
+        )
     _install_gemini_retry_notice()
     return genai.Client(api_key=api_key, http_options=GEMINI_HTTP_OPTIONS)
