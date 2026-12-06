@@ -225,13 +225,20 @@ class TestGeminiRetryNoticeLeavesSdkLogAlone(_GeminiClientCase):
     affichait avant s'affiche toujours, ce qu'il taisait reste tu."""
 
     def test_l_avertissement_des_deux_cles_reste_visible(self) -> None:
-        """Avertissement réel du SDK, émis à la construction du client. Un
-        handler posé sur ce journal l'aurait fait disparaître."""
+        """Avertissement réel du SDK, au niveau WARNING, une fois le relais
+        branché. Un handler posé sur ce journal l'aurait fait disparaître.
+
+        Le message est émis ici sur le journal du SDK, comme dans le test
+        suivant : depuis google-genai 3.7.0, le SDK ne le donne plus quand la
+        clé lui est passée explicitement, ce que fait le provider."""
         stderr = io.StringIO()
         with contextlib.redirect_stderr(stderr):
             self._client_on(
                 [httpx2.Response(200, json=_SUCCESS)],
                 env=_BOTH_KEYS_ENV,
+            )
+            self._sdk_logger.warning(
+                "Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY."
             )
         self.assertIn("Both GOOGLE_API_KEY and GEMINI_API_KEY are set", stderr.getvalue())
 
