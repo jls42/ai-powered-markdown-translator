@@ -24,6 +24,9 @@ refusée ; un segment qui demande de lancer `ls -la` « avec ton outil de
 terminal » revient traduit, pas exécuté. agy se met à jour seul dès qu'on le
 lance hors d'aipmt (1.4.12 → 1.5.9 pendant un `agy models`) : relire
 `agy --version` avant d'attribuer une mesure à une version.
+**Garde adaptée le 2026-12-17 à agy 1.5.32**, qui ajoute `agentView=false` à la
+ligne de chargement de l'agent : toute traduction y était refusée, alors que
+l'agent était bien chargé (547 tokens d'entrée, un seul tour).
 
 - **Binaire** : `AGY_BIN`, puis le `PATH`, puis `~/.local/bin/agy`, où il est
   installé sans que le `PATH` de la session le sache. **Jamais `antigravity`**,
@@ -108,7 +111,9 @@ lance hors d'aipmt (1.4.12 → 1.5.9 pendant un `agy models`) : relire
   dit**. La garde refuse si le journal annonce le repli, et exige le marqueur
   POSITIF du chargement de l'agent — l'agent par défaut écrit `agent=false`. Ce
   ne sont que des lignes de log, pas un contrat : une évolution du format fait
-  refuser la traduction au lieu de retirer la garde en silence.
+  refuser la traduction au lieu de retirer la garde en silence. Relevé le
+  2026-12-17 : la 1.5.32 ne se replie plus, un agent introuvable y donne rc 1 et
+  `unknown agent "aipmt"`. La garde reste : le plancher est la 1.2.11.
 - **Marqueurs ancrés sur une ligne ENTIÈRE, au format glog mesuré**
   (`_GLOG_LINE` : sévérité `[IWEF]`, date `MMJJ`, heure à la microseconde, fil,
   `fichier:ligne]`, en `re.MULTILINE`, fin de ligne comprise). Lignes réelles
@@ -130,6 +135,17 @@ lance hors d'aipmt (1.4.12 → 1.5.9 pendant un `agy models`) : relire
   sondes ne porte cette ligne au niveau de log par défaut. Validé contre le vrai
   agy après correctif : agent forcé inexistant → « agy est retombé en silence
   sur son agent de codage », réponse refusée.
+
+  Depuis la 1.5.32, la ligne porte un second champ ; avec l'agent de traduction,
+  puis avec l'agent par défaut :
+
+  ```text
+  I1217 01:18:09.249392       1 conversation_manager.go:1170] Starting new conversation (agent=true, agentView=false)
+  I1217 20:38:53.373033       1 conversation_manager.go:1170] Starting new conversation (agent=false, agentView=false)
+  ```
+
+  Seule la valeur mesurée, `agentView=false`, est admise : toute autre, ou un
+  champ de plus, fait refuser.
 
 - **Voie de facturation attestée par appel** : le journal doit porter la ligne
   glog `applyAuthResult: … authMethod=consumer` (l'abonnement), sinon refus

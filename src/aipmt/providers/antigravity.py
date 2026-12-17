@@ -191,8 +191,11 @@ ANTIGRAVITY_CHECK_TIMEOUT = 120
 _GLOG_LINE = r"^[IWEF]\d{4} \d{2}:\d{2}:\d{2}\.\d+ +\d+ [\w./-]+:\d+\] "
 
 
+# La 1.5.32 a ajouté « , agentView=false » (mesuré le 2026-12-17) : seule cette
+# valeur est admise, toute autre fait refuser.
 _ANTIGRAVITY_AGENT_LOADED_REGEX = re.compile(
-    _GLOG_LINE + r"Starting new conversation \(agent=true\)$", re.MULTILINE
+    _GLOG_LINE + r"Starting new conversation \(agent=true(?:, agentView=false)?\)$",
+    re.MULTILINE,
 )
 
 
