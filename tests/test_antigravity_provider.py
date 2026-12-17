@@ -956,6 +956,29 @@ class TestAntigravityLogAnchoring(_AgyTestCase):
                 ):
                     self._traduire(fake)
 
+    def test_agent_view_field_of_agy_1_5_32(self):
+        """Lignes relevées sur la 1.5.32 : le champ ajouté est admis à la valeur
+        mesurée, et lui seul ; l'agent par défaut (`agent=false`) refuse toujours."""
+        ligne = (
+            "I1217 01:18:09.249392       1 conversation_manager.go:1170] "
+            "Starting new conversation (agent=true, agentView=false)"
+        )
+        self._traduire(_FakePopen(journal=_journal(agent=None, echos=[ligne])))
+        refusees = (
+            "I1217 20:38:53.373033       1 conversation_manager.go:1170] "
+            "Starting new conversation (agent=false, agentView=false)",
+            ligne.replace("agentView=false", "agentView=true"),
+            ligne.replace("agentView=false", "autre=false"),
+            f"{ligne} (cité)",
+        )
+        for refusee in refusees:
+            with self.subTest(refusee):
+                fake = _FakePopen(journal=_journal(agent=None, echos=[refusee]))
+                with self.assertRaisesRegex(
+                    antigravity._AntigravityCallError, "ne confirme pas le chargement"
+                ):
+                    self._traduire(fake)
+
     def test_fallback_text_outside_a_glog_line_does_not_refuse(self):
         """Faux positif évité : traduire un texte qui cite le repli ne doit pas
         faire croire à un repli."""
