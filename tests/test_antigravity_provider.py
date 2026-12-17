@@ -972,13 +972,12 @@ class TestAntigravityLogAnchoring(_AgyTestCase):
             f"{ligne} (cité)",
         )
         for refusee in refusees:
-            with (
-                self.subTest(refusee),
-                self.assertRaisesRegex(
+            with self.subTest(refusee):
+                fake = _FakePopen(journal=_journal(agent=None, echos=[refusee]))
+                with self.assertRaisesRegex(
                     antigravity._AntigravityCallError, "ne confirme pas le chargement"
-                ),
-            ):
-                self._traduire(_FakePopen(journal=_journal(agent=None, echos=[refusee])))
+                ):
+                    self._traduire(fake)
 
     def test_fallback_text_outside_a_glog_line_does_not_refuse(self):
         """Faux positif évité : traduire un texte qui cite le repli ne doit pas
