@@ -87,6 +87,14 @@ Ce que ça implique, et ce qui l'encode :
   perdu que 8 points pour toute la nuit, sondes comprises. Lancer d'abord les
   README, courts, puis autant de CHANGELOG que la fenêtre en laisse : une
   fenêtre épuisée en cours de route jette les segments déjà payés.
+- **Remesuré la nuit du 2026-12-20, sur la 1.19.2** (README de 62 000
+  caractères, CHANGELOG de 148 000), 4 jobs par provider, les deux en même
+  temps. Codex, `gpt-6.1-sol` : environ 2,8 points de la fenêtre de 5 h et 269
+  à 368 s par README, environ 8,5 points et 990 à 1 084 s par CHANGELOG ; les
+  14 README et 2 CHANGELOG (hi, ja) ont pris 56 points de la fenêtre et 9 de la
+  semaine. Antigravity, `gemini-helium-medium` : 11 CHANGELOG pour 25 points de
+  la fenêtre Gemini et 7 de la semaine, 174 à 280 s chacun. Le plafond de
+  1 800 s ne garde plus qu'une marge de ×1,7 sur un CHANGELOG par Codex.
 - **Contrôler chaque traduction par `scripts/compare_structure.py`, quel que
   soit le provider.** Le même soir, Antigravity a rendu un CHANGELOG italien
   qui recopiait en double toute l'entrée 1.15.0 et ouvrait un bloc de code
@@ -97,6 +105,10 @@ Ce que ça implique, et ce qui l'encode :
   CHANGELOG coréen, le même soir, lui échappaient. `compare_structure.py` voit
   les deux (« fences 1≠0; code 1159≠1043 », « gras 312≠314 »). L'italien a
   été relancé sur Codex, le coréen sur Antigravity.
+  Le chinois et le coréen, qui n'ont pas de capitales, rendent en gras les mots
+  que la source met en capitales (`FORME`, `PAQUET`) : un écart « gras » en plus
+  y est normal, mais à vérifier ligne par ligne, car le total compense. Le
+  2026-12-20, six ajouts du CHANGELOG coréen masquaient un gras perdu.
 - `REGEN_PROVIDER=openai|gemini|grok|openrouter` est **refusé** (exit 1, message
   qui cite cette règle) tant que `REGEN_ALLOW_PAID_API=1` n'est pas posé en plus.
   OpenRouter exige en outre un `REGEN_MODEL` : c'est un routeur, il n'a pas de
