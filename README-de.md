@@ -1,50 +1,53 @@
 # KI-gestützter Markdown-Übersetzer
 
-🌍 [Français](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README.md) | [English](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-en.md) | [Español](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-es.md) | [中文](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-zh.md) | [Deutsch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-de.md) | [日本語](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ja.md) | [한국어](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ko.md) | [العربية](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ar.md) | [हिन्दी](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-hi.md) | [Italiano](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-it.md) | [Nederlands](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-nl.md) | [Polski](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-pl.md) | [Português](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-pt.md) | [Română](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ro.md) | [Svenska](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-sv.md)
+🌍 [Französisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README.md) | [Englisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-en.md) | [Spanisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-es.md) | [Chinesisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-zh.md) | [Deutsch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-de.md) | [Japanisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ja.md) | [Koreanisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ko.md) | [Arabisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ar.md) | [Hindi](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-hi.md) | [Italienisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-it.md) | [Niederländisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-nl.md) | [Polnisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-pl.md) | [Portugiesisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-pt.md) | [Rumänisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-ro.md) | [Schwedisch](https://github.com/jls42/ai-powered-markdown-translator/blob/main/README-sv.md)
 
 <h4 align="center">📊 Codequalität</h4>
 
 <p align="center">
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=alert_status" alt="Quality Gate Status"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=security_rating" alt="Security Rating"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=reliability_rating" alt="Reliability Rating"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=sqale_rating" alt="Maintainability Rating"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=alert_status" alt="Quality-Gate-Status"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=security_rating" alt="Sicherheitsbewertung"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=reliability_rating" alt="Zuverlässigkeitsbewertung"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=sqale_rating" alt="Wartbarkeitsbewertung"></a>
 </p>
 <p align="center">
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=coverage" alt="Coverage"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=vulnerabilities" alt="Vulnerabilities"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=coverage" alt="Testabdeckung"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=vulnerabilities" alt="Schwachstellen"></a>
   <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=bugs" alt="Bugs"></a>
   <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=code_smells" alt="Code Smells"></a>
 </p>
 <p align="center">
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=duplicated_lines_density" alt="Duplicated Lines (%)"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=sqale_index" alt="Technical Debt"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=ncloc" alt="Lines of Code"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=duplicated_lines_density" alt="Duplizierte Zeilen (%)"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=sqale_index" alt="Technische Schulden"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=jls42_ai-powered-markdown-translator"><img src="https://sonarcloud.io/api/project_badges/measure?project=jls42_ai-powered-markdown-translator&metric=ncloc" alt="Codezeilen"></a>
 </p>
 <p align="center">
-  <a href="https://app.codacy.com/gh/jls42/ai-powered-markdown-translator/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade"><img src="https://app.codacy.com/project/badge/Grade/ae3e86bcb20643308c5eb5e1380e3b3c" alt="Codacy Badge"></a>
+  <a href="https://app.codacy.com/gh/jls42/ai-powered-markdown-translator/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade"><img src="https://app.codacy.com/project/badge/Grade/ae3e86bcb20643308c5eb5e1380e3b3c" alt="Codacy-Abzeichen"></a>
   <a href="https://www.codefactor.io/repository/github/jls42/ai-powered-markdown-translator"><img src="https://www.codefactor.io/repository/github/jls42/ai-powered-markdown-translator/badge" alt="CodeFactor"></a>
 </p>
 
-Übersetzt Markdown-Dateien von einer Sprache in eine andere unter Beibehaltung der
+Übersetzt Markdown-Dateien von einer Sprache in eine andere und bewahrt dabei die
 Struktur: Codeblöcke, Inline-Code, URLs, Anker, Tabellen und Front
-Matter. Elf Möglichkeiten, ein Modell aufzurufen – fünf APIs, vier Abonnements ohne
-nutzungsbasierte Abrechnung, zwei Router – und eine veröffentlichte Messung dessen, was jedes
-Modell tatsächlich beibehält.
+Matter. Elf Möglichkeiten, ein Modell aufzurufen — fünf APIs, vier Abonnements ohne
+nutzungsabhängige Abrechnung, zwei Router — und eine veröffentlichte Messung dessen, was jedes
+Modell tatsächlich bewahrt.
 
-## Auf einen Blick
+## Kurzüberblick
 
-- **Elf Provider-Wege**: APIs von OpenAI, Mistral, Claude, Gemini und Grok;
-  Abonnements für ChatGPT (Codex), Grok, Google (Antigravity) und Claude (Claude
-  Code) ohne nutzungsbasierte Abrechnung; OpenCode-Router (Open Source, kostenlos oder lokal) und OpenRouter
+- **Elf Provider-Zugangswege**: APIs von OpenAI, Mistral, Claude, Gemini und Grok;
+  Abonnements von ChatGPT (Codex), Grok, Google (Antigravity) und Claude (Claude
+  Code) ohne nutzungsabhängige Abrechnung; die Router OpenCode (Open Source, kostenlos oder lokal) und OpenRouter
   (über 400 Modelle).
-- **Keine Fehler durch verloren gegangene Tokens**: Codeblöcke, Inline-Code,
+- **Keine Fehler durch verlorene Tokens**: Codeblöcke, Inline-Code,
   URLs, Anker und Zitate werden vor dem Aufruf durch Tokens ersetzt und
-  bei der Rückgabe überprüft. Fehlt auch nur eines, wird die Datei nicht geschrieben.
-- **Lange Dokumente**: Segmentierung passend zum Kontextfenster des Modells.
-- **`--news`-Modus**: Geschützte englische Zitate und sprachspezifisch verwaltete Flaggen
-  für News- und Monitoring-Artikel.
-- **`--eco`-Modus**: Schnelle und kostengünstigere Modelle.
+  nach der Rückgabe überprüft. Fehlt eines, wird die Datei nicht geschrieben.
+- **Lange Dokumente**: Segmentierung entsprechend dem Kontextfenster des Modells.
+- **Zahlen im Format der jeweiligen Sprache**: `120 000` und `1,5` werden im Englischen zu `120,000`
+  und `1.5`, im Hindi zu `1,20,000` und `1.5`, auch in Tabellen. Dies ist
+  eine Anweisung an das Modell, deren Einhaltung nach der Rückgabe durch keine Schutzprüfung überprüft wird.
+- **Modus `--news`**: geschützte englische Zitate und sprachabhängige
+  Flaggen für Artikel zur Nachrichtenbeobachtung.
+- **Modus `--eco`**: schnelle und günstigere Modelle.
 - Optionale **Übersetzungsnotiz**, oben, unten oder an beiden Stellen.
 
 ## Installation
@@ -55,18 +58,18 @@ aipmt --help                                   # ou : python -m aipmt --help
 ```
 
 Python 3.11 oder neuer. Zur Installation aus dem Repository siehe
-[Beitragen](#mitwirken).
+[Mitwirken](#mitwirken).
 
 ## Konfiguration
 
-Schlüssel werden an drei Orten gelesen, nach absteigender Priorität; jeder füllt
-nur das aus, was der vorherige leer lässt.
+Die Schlüssel werden an drei Stellen eingelesen, von der höchsten zur niedrigsten Priorität; jede
+ergänzt nur das, was die vorherige leer lässt.
 
-|     | Wo                                                    | Wofür                                 |
-| --- | ----------------------------------------------------- | ------------------------------------- |
-| 1   | Umgebungsvariablen                                    | CI, Container, punktuelle Ausnahme    |
-| 2   | `.env` des aktuellen Verzeichnisses (oder eines übergeordneten) | ein projektspezifischer Schlüssel     |
-| 3   | `~/.config/aipmt/.env`                                         | einmal installiert, gilt überall      |
+|     | Wo                                            | Wofür                             |
+| --- | --------------------------------------------- | ------------------------------------- |
+| 1   | Umgebungsvariablen                     | CI, Container, einmalige Überschreibung |
+| 2   | `.env` im aktuellen Verzeichnis (oder einem übergeordneten) | ein projektspezifischer Schlüssel            |
+| 3   | `~/.config/aipmt/.env`                        | einmal eingerichtet, überall gültig       |
 
 ```bash
 mkdir -p ~/.config/aipmt
@@ -82,19 +85,19 @@ chmod 600 ~/.config/aipmt/.env
 ```
 
 `GEMINI_API_KEY` wird anstelle von `GOOGLE_API_KEY` akzeptiert. Die
-Benutzerdatei folgt `XDG_CONFIG_HOME` (nur absoluter Pfad) und `%APPDATA%`
-unter Windows. Liegt kein Schlüssel vor, listet der Befehl alle drei Speicherorte auf.
+Benutzerdatei richtet sich nach `XDG_CONFIG_HOME` (nur absoluter Pfad) und `%APPDATA%`
+unter Windows. Ohne Schlüssel listet der Befehl die drei Speicherorte auf.
 
-**Die `.env` eines Projekts kann weder Aufrufe umleiten noch das ausgeführte
-Programm festlegen.** Sie liefert Schlüssel, niemals ein Ziel oder eine Binärdatei: Jede
-Variable mit `_BASE_URL`, `_API_BASE`, `_ENDPOINT` oder `_BIN` (`CODEX_BIN`,
+**Die `.env` eines Projekts kann weder Aufrufe umleiten noch das ausgeführte Programm
+auswählen.** Sie liefert Schlüssel, niemals ein Ziel oder eine Binärdatei: Alle
+Variablen mit `_BASE_URL`, `_API_BASE`, `_ENDPOINT` oder `_BIN` (`CODEX_BIN`,
 `GROK_BIN`, `OPENCODE_BIN`, `AGY_BIN`), `GROK_HOME`, Proxys (`HTTP_PROXY`,
 `HTTPS_PROXY`, `ALL_PROXY`), Zertifikatsspeicher (`SSL_CERT_FILE`,
 `SSL_CERT_DIR`, `REQUESTS_CA_BUNDLE`, `CURL_CA_BUNDLE`) und `XDG_CONFIG_HOME` /
-`APPDATA` wird darin mit einer Warnung ignoriert. Ein geklontes Repository darf
-weder Ihren Schlüssel abfangen noch Sie dazu bringen, bei der ersten
-Übersetzung dessen eigenes Programm auszuführen. Diese Datei wird zudem ohne Interpolation gelesen:
-`NOM=${OPENAI_API_KEY}` kopiert den Schlüssel darin nicht. Setzen Sie diese Variablen in
+`APPDATA` werden dort mit einer Warnung ignoriert. Ein geklontes Repository darf
+Ihren Schlüssel nicht abfangen oder Sie dazu bringen können, bei der
+ersten Übersetzung sein eigenes Programm auszuführen. Diese Datei wird außerdem ohne Interpolation gelesen:
+`NOM=${OPENAI_API_KEY}` kopiert den Schlüssel dort nicht. Setzen Sie diese Variablen in
 der Umgebung oder in `~/.config/aipmt/.env`.
 
 Optionale Variablen: `XAI_BASE_URL` (Standard `https://api.x.ai/v1`),
@@ -103,8 +106,8 @@ Optionale Variablen: `XAI_BASE_URL` (Standard `https://api.x.ai/v1`),
 (Standard 900), `GROK_TRANSLATE_SANDBOX`, `AGY_BIN`, `AGY_TIMEOUT` (Standard 900),
 `OPENCODE_BIN`, `OPENCODE_TIMEOUT` (Standard 600), `OPENROUTER_BASE_URL`
 (`https://` erforderlich), `OPENROUTER_TIMEOUT` (Standard 900),
-`OPENROUTER_PREFLIGHT_TIMEOUT` (Standard 30). Jede wird im Abschnitt
-ihres Providers näher beschrieben.
+`OPENROUTER_PREFLIGHT_TIMEOUT` (Standard 30). Jede wird im
+Abschnitt ihres Providers ausführlich beschrieben.
 
 ## Erste Schritte
 
@@ -119,117 +122,122 @@ aipmt --source_dir content/fr --target_dir content/en --source_lang fr --target_
 aipmt --use_gemini --file document.md --target_dir out/ --target_lang ja
 ```
 
-Wird `document.md` ins Spanische übersetzt, ergibt sich `document-es.md` in `--target_dir`;
-mit `--include_model` entsteht `document-es-gpt-6.1-terra.md`. Die Dateiendung wird
-stets zu `.md` – aus `article.mdx` wird `article-en.md` – außer bei
-`--keep_filename`, wodurch der ursprüngliche Name beibehalten wird. Eine bereits vorhandene Übersetzung
+`document.md` ergibt bei einer Übersetzung ins Spanische `document-es.md` in `--target_dir`;
+mit `--include_model` ergibt sich `document-es-gpt-6.1-terra.md`. Die Dateiendung wird
+immer zu `.md` — `article.mdx` ergibt `article-en.md` — außer mit
+`--keep_filename`, wodurch der ursprüngliche Name erhalten bleibt. Eine bereits vorhandene Übersetzung
 wird ohne `--force` übersprungen.
 
-Exit-Codes: `0`, wenn alles erfolgreich war oder übersprungen wurde, `1`, wenn mindestens eine Datei
-fehlgeschlagen ist (Liste auf der Standardfehlerausgabe), `2`, wenn die Ursache an der Konfiguration liegt.
-Eine fehlgeschlagene Datei wird niemals geschrieben, selbst wenn der Schreibvorgang selbst fehlschlägt:
-Der Inhalt wird daneben geschrieben und anschließend umbenannt. Ein erneutes Ausführen genügt.
+Exit-Codes: `0`, wenn alles erfolgreich abgeschlossen oder übersprungen wurde, `1`, wenn mindestens eine Datei
+fehlgeschlagen ist (Liste auf der Standardfehlerausgabe), `2`, wenn die Konfiguration die Ursache ist.
+Eine fehlgeschlagene Datei wird niemals geschrieben, auch wenn das Schreiben selbst fehlschlägt:
+Der Inhalt wird zunächst in eine benachbarte Datei geschrieben und anschließend umbenannt. Ein erneuter Aufruf genügt.
 
 ## Welches Modell wählen
 
-Gemessen an zwei realen Dokumenten, die von jedem Modell in dieselben vierzehn
-Sprachen übersetzt wurden. **Die Zahl steht für die Anzahl der Sprachen von vierzehn, bei denen die
-Übersetzung geschrieben wurde und nichts von der Quelle abweicht.**
+Gemessen an zwei echten Dokumenten, die von
+jedem Modell in dieselben vierzehn Sprachen übersetzt wurden. **Die Zahl gibt an, in wie vielen der vierzehn Sprachen die
+Übersetzung geschrieben wird und nichts von der Quelle abweicht.**
 
-| Modell                | Zugriffsmethode                   | Dichter News-Artikel    | Diese README | Was abweicht und bei wie vielen Sprachen                                                                                                                           |
+| Modell                | Zugang                 | Dichter Artikel zur Nachrichtenbeobachtung | Dieses README    | Was abweicht und in wie vielen Sprachen                                                                                                                          |
 | --------------------- | --------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Gemini 3.8 Flash**  | Google-Abonnement (Antigravity)   | ✅ 14/14                | ✅ 14/14     | nichts, bei keinem der beiden Dokumente                                                                                                                            |
-| **Claude Sonnet 5.5** | Anthropic-API-Schlüssel           | ✅ 14/14                | ✅ 14/14     | nichts, bei keinem der beiden Dokumente                                                                                                                            |
-| **Gemini 3.7 Flash**  | Google-API-Schlüssel              | ✅ 14/14                | ⚠️ 13/14     | 1 von 14 Sprachen: ein fett gedrucktes Wort mehr (ja)                                                                                                              |
-| **Gemini 3.7 Flash**  | Google-Abonnement (Antigravity)   | ✅ 14/14                | ⚠️ 13/14     | 1 von 14 Sprachen: ein fett gedrucktes Wort weniger (ko)                                                                                                           |
-| **GPT-5.6 Sol**       | ChatGPT-Abonnement oder OpenAI-Schlüssel | ✅ 14/14         | ⚠️ 12/14     | 2 von 14 Sprachen: ein fett gedrucktes Wort weniger (ar, ja)                                                                                                       |
-| **GLM-5.2**           | OpenRouter-Schlüssel              | ✅ 14/14                | ⚠️ 11/14     | 3 von 14 Sprachen: ein fett gedrucktes Wort weniger (hi, ja, ko)                                                                                                   |
-| Claude Sonnet 5       | Claude-Abonnement (Claude Code)   | ⚠️ 13/14                | ⚠️ 13/14     | 1 von 14 Sprachen beim Artikel: ein fett gedrucktes Wort mehr (zh); 1 bei dieser README: eine Tabellenzeile an die vorherige angehängt, bei der Anzeige ausgeblendet (ar) |
-| Claude Haiku 4.5      | Claude-Abonnement (Claude Code)   | ⚠️ 11/14                | ✅ 14/14     | 3 Sprachen beim Artikel: eine Abschnittsüberschrift auf Ebene 1 heraufgestuft (en, pl, ro); bei dieser README nichts für den Vergleicher, aber interne Links auf Englisch verdoppelt |
-| Claude Sonnet 5       | Anthropic-API-Schlüssel           | ⚠️ 11/14                | ⚠️ 12/14     | 3 Sprachen beim Artikel: ein zusätzlicher Codeblock aufgetaucht (es, de, hi); 2 bei dieser README: ein Link ohne Formatierung (sv), ein fett gedrucktes Wort (zh) |
-| Claude Haiku 4.5      | Anthropic-API-Schlüssel           | ⚠️ 7/14                 | ✅ 14/14     | 7 Sprachen beim Artikel: eine Abschnittsüberschrift auf Ebene 1 heraufgestuft – auf Japanisch auf Französisch geblieben; nichts bei dieser README                 |
-| Claude Haiku 5.5      | Anthropic-API-Schlüssel           | ⚠️ 11/14                | ❌ 12/14     | 3 Sprachen beim Artikel: Ebene einer Abschnittsüberschrift geändert oder verdoppelt (ja, ko, zh); bei dieser README 2 Sprachen abgelehnt, Inline-Code-Fragmente verloren (ar, hi) |
-| Qwen 3.7 Flash        | OpenRouter-Schlüssel              | ❌ 8/14                 | ⚠️ 10/14     | 1 Sprache beim Artikel abgelehnt, 5 weitere weichen ab; bei dieser README rund 40 Wörter als `code` formatiert (ar)                                       |
-| Grok 4.6              | Grok-Abonnement                   | ❌ 8/14                 | nicht bewertet | 5 von 14 Sprachen abgelehnt, da Inline-Codes und URLs fehlten; Niederländisch weicht komplett ab                                                                   |
-| GPT-OSS 20B           | Lokales Modell (Ollama)           | ❌ 7/14                 | nicht erneut gemessen | 4 von 14 Sprachen abgelehnt: Das Modell beließ dort Passagen auf Französisch, die Sicherheitsprüfung fing sie ab                                           |
-| MiMo v2.5 (kostenlos) | OpenCode Zen, ohne Konto          | ❌ 11/14                | nicht erneut gemessen | 1 Sprache abgelehnt; ein Abschnitt auf Polnisch verloren gegangen                                                                                         |
-| Mistral Large         | Mistral-API-Schlüssel             | ❌ 5/14                 | ❌ 1/14      | **Ein ganzer Abschnitt verschwindet**: 1 Sprache beim Artikel (hi), 3 bei dieser README (ar, hi, ko) – und 3 Sprachen beim Artikel abgelehnt                      |
-| DeepSeek V4 Flash     | OpenRouter-Schlüssel              | ❌ 3/14                 | nicht erneut gemessen | 10 von 14 Sprachen abgelehnt; 37 Minuten pro Sprache                                                                                                      |
-| Claude Opus 5.5       | Claude-Abonnement (Claude Code)   | ❌ 0/14                 | ✅ 14/14     | Artikel in allen 14 Sprachen durch die Guardrails von Opus abgelehnt, wegen einer biologischen Kurzmeldung; nichts bei dieser README                               |
+| **Gemini 3.8 Flash**  | Google-Abonnement (Antigravity)   | ✅ 14/14                | ✅ 14/14     | nichts, bei keinem der beiden Dokumente                                                                                                                                 |
+| **Claude Sonnet 5.5** | API-Schlüssel von Anthropic                 | ✅ 14/14                | ✅ 14/14     | nichts, bei keinem der beiden Dokumente                                                                                                                                 |
+| **Gemini 3.7 Flash**  | API-Schlüssel von Google                    | ✅ 14/14                | ⚠️ 13/14     | 1 von 14 Sprachen: ein zusätzliches fett gedrucktes Wort (ja)                                                                                                                      |
+| **Gemini 3.7 Flash**  | Google-Abonnement (Antigravity)   | ✅ 14/14                | ⚠️ 13/14     | 1 von 14 Sprachen: ein fett gedrucktes Wort weniger (ko)                                                                                                                     |
+| **GPT-5.6 Sol**       | ChatGPT-Abonnement oder OpenAI-Schlüssel | ✅ 14/14                | ⚠️ 12/14     | 2 von 14 Sprachen: ein fett gedrucktes Wort weniger (ar, ja)                                                                                                                |
+| **GLM-5.2**           | OpenRouter-Schlüssel                    | ✅ 14/14                | ⚠️ 11/14     | 3 von 14 Sprachen: ein fett gedrucktes Wort weniger (hi, ja, ko)                                                                                                            |
+| Claude Sonnet 5       | Claude-Abonnement (Claude Code)   | ⚠️ 13/14                | ⚠️ 13/14     | 1 von 14 Sprachen beim Artikel: ein zusätzliches fett gedrucktes Wort (zh); 1 bei diesem README: eine Tabellenzeile hängt an der vorherigen und wird bei der Darstellung ausgeblendet (ar)            |
+| Claude Haiku 4.5      | Claude-Abonnement (Claude Code)   | ⚠️ 11/14                | ✅ 14/14     | 3 Sprachen beim Artikel: eine Abschnittsüberschrift auf Ebene 1 hochgestuft (en, pl, ro); bei diesem README erkennt der Vergleicher nichts, interne Links sind jedoch zusätzlich auf Englisch vorhanden |
+| Claude Sonnet 5       | API-Schlüssel von Anthropic                 | ⚠️ 11/14                | ⚠️ 12/14     | 3 Sprachen beim Artikel: ein zusätzlicher Codeblock (es, de, hi); 2 bei diesem README: ein Link ohne Markup (sv), ein fett gedrucktes Wort (zh)                              |
+| Claude Haiku 4.5      | API-Schlüssel von Anthropic                 | ⚠️ 7/14                 | ✅ 14/14     | 7 Sprachen beim Artikel: eine Abschnittsüberschrift auf Ebene 1 hochgestuft — auf Japanisch blieb sie auf Französisch; nichts bei diesem README                                              |
+| Claude Haiku 5.5      | API-Schlüssel von Anthropic                 | ⚠️ 11/14                | ❌ 12/14     | 3 Sprachen beim Artikel: die Ebene einer Abschnittsüberschrift geändert oder die Überschrift verdoppelt (ja, ko, zh); bei diesem README 2 Sprachen abgelehnt, Inline-Code verloren (ar, hi)    |
+| Qwen 3.7 Flash        | OpenRouter-Schlüssel                    | ❌ 8/14                 | ⚠️ 10/14     | 1 Sprache beim Artikel abgelehnt, 5 weitere weichen ab; bei diesem README rund vierzig Wörter in `code` gesetzt (ar)                                                    |
+| Grok 4.6              | Grok-Abonnement                   | ❌ 8/14                 | nicht bewertet     | 5 von 14 Sprachen abgelehnt, weil Inline-Code und URLs nicht zurückgegeben wurden; Niederländisch weicht durchgehend ab                                                               |
+| GPT-OSS 20B           | lokales Modell (Ollama)             | ❌ 7/14                 | nicht erneut gemessen | 4 von 14 Sprachen abgelehnt: Das Modell ließ dort Passagen auf Französisch stehen, die Schutzprüfung stoppte sie                                                                  |
+| MiMo v2.5 (kostenlos)   | OpenCode Zen, ohne Konto         | ❌ 11/14                | nicht erneut gemessen | 1 Sprache abgelehnt; ein Abschnitt auf Polnisch verloren                                                                                                                  |
+| Mistral Large         | API-Schlüssel von Mistral                   | ❌ 5/14                 | ❌ 1/14      | **ein ganzer Abschnitt verschwindet**: 1 Sprache beim Artikel (hi), 3 bei diesem README (ar, hi, ko) — und 3 Sprachen beim Artikel abgelehnt                                |
+| DeepSeek V4 Flash     | OpenRouter-Schlüssel                    | ❌ 3/14                 | nicht erneut gemessen | 10 von 14 Sprachen abgelehnt; 37 Minuten pro Sprache                                                                                                                 |
+| Claude Opus 5.5       | Claude-Abonnement (Claude Code)   | ❌ 0/14                 | ✅ 14/14     | der Artikel wurde in allen 14 Sprachen durch die Schutzmechanismen von Opus wegen einer Kurzmeldung zur Biologie abgelehnt; nichts bei diesem README                                               |
 
 |     | Bedeutung des Symbols                                                                                                                                                                                 |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ✅  | Alle vierzehn Sprachen übersetzt und nichts weicht von der Quelle ab                                                                                                                                  |
-| ⚠️  | Alle vierzehn Sprachen übersetzt; was abweicht, ist **Formatierung** – ein fett gedrucktes Wort, ein `code`, ein Link ohne eckige Klammern. Kein Text, keine URL, kein Codeblock und kein Abschnitt fehlt |
-| ❌  | Mindestens eine Sprache konnte nicht übersetzt werden – die Datei wird abgelehnt, nicht geschrieben – **oder** in einer geschriebenen Datei fehlt Inhalt                                              |
+| ✅  | alle vierzehn Sprachen übersetzt, und nichts weicht von der Quelle ab                                                                                                                                       |
+| ⚠️  | alle vierzehn Sprachen übersetzt; die Abweichungen betreffen das **Markup** — ein fett gedrucktes Wort, ein `code`, ein Link, der seine Klammern verliert. Kein Text, keine URL, kein Codeblock und kein Abschnitt fehlt |
+| ❌  | mindestens eine Sprache konnte nicht übersetzt werden — die Datei wird abgelehnt und nicht geschrieben — **oder** in einer geschriebenen Datei fehlt Inhalt                                                                      |
 
-Die wichtigsten Erkenntnisse:
+Was Sie daraus mitnehmen sollten:
 
-- **Eine abgelehnte Übersetzung ist keine beschädigte Übersetzung.** Wenn bei der
-  Rückgabe ein Token fehlt, wird die Datei nicht geschrieben und die Sprache zählt als
-  abgelehnt. Genau das passiert Grok beim Artikel: Vier Inline-Codes und
-  drei URLs gingen bereits im ersten Segment bei den fünf nicht-lateinischen Schriftsystemen verloren.
-- **Ein Modell kann ein ganzes Dokument wegen eines einzigen Satzes ablehnen.** Opus 5.5
-  übersetzt diese README ohne jede Abweichung, aber keinen einzigen News-Artikel: Seine
-  Guardrails brechen die Antwort bei einer biologischen Kurzmeldung ab. Die Datei wird
-  nicht geschrieben, und aipmt gibt den Grund an.
+- **Eine abgelehnte Übersetzung ist keine beschädigte Übersetzung.** Wenn bei der Rückgabe ein Token
+  fehlt, wird die Datei nicht geschrieben und die Sprache zählt als
+  abgelehnt. Genau das passiert Grok beim Artikel: vier Inline-Code-Elemente und
+  drei URLs gehen bereits im ersten Segment verloren, in den fünf nichtlateinischen Schriftsystemen.
+- **Ein Modell kann wegen eines einzigen Satzes ein ganzes Dokument ablehnen.** Opus 5.5
+  übersetzt dieses README ohne Abweichung, aber keinen Artikel zur Nachrichtenbeobachtung: Seine
+  Schutzmechanismen stoppen die Antwort bei einer Kurzmeldung zur Biologie. Die Datei wird
+  nicht geschrieben, und aipmt nennt den Grund.
 - **Dieses Sicherheitsnetz deckt weder Überschriften, Tabellen, Front Matter noch den
-  Text ab.** Entfernt ein Modell einen Abschnitt, liefert es eine Datei, die das Tool
-  anstandslos schreibt – so geschieht es bei Mistral. Diese Elemente können nicht
-  durch ein Token ersetzt werden und die aktuellen Schutzprüfungen kontrollieren sie nicht;
-  `scripts/compare_structure.py` erkennt einen verlorenen Abschnitt, allerdings erst im Nachhinein.
-- **Grok hat keine Bewertung für diese README**: Die CLI-Sitzung lief nach zwölf
-  Sprachen ab, davon elf ohne Abweichung. Ein abgebrochener Durchlauf wird nicht bewertet.
-- **Die Dichte des Dokuments wiegt schwerer als die Sprache.** Grok bewältigt
-  gewöhnliche READMEs problemlos, bricht jedoch bei einem linkreichen Artikel ein,
-  selbst auf Niederländisch.
+  Text ab.** Wenn ein Modell einen Abschnitt entfernt, liefert es eine Datei, die das Tool
+  anstandslos schreibt — so bei Mistral. Diese Elemente lassen sich nicht
+  durch ein Token ersetzen, und die aktuellen Schutzprüfungen kontrollieren sie nicht;
+  `scripts/compare_structure.py` erkennt einen verlorenen Abschnitt, aber erst im Nachhinein.
+- **Das Modell in der ersten Zeile wird über das Google-Abonnement nicht mehr angeboten.**
+  Antigravity hat Gemini 3.8 Flash am 19. Dezember entfernt, und
+  `--use_antigravity` wechselt zu Gemini Helium, das bei diesem README nur auf Japanisch
+  und Hindi gemessen wurde: sieben von sieben Übersetzungen ohne Abweichung. Die Zeile bleibt
+  eine datierte Messung und zeigt nicht das aktuelle Standardmodell.
+- **Grok hat für dieses README keine Bewertung**: Seine CLI-Sitzung lief nach zwölf
+  Sprachen ab, davon elf ohne Abweichung. Eine unterbrochene Messreihe wird nicht bewertet.
+- **Die Dichte des Dokuments zählt mehr als die Sprache.** Grok bewältigt
+  gewöhnliche READMEs und scheitert an einem Artikel voller Links, auch auf
+  Niederländisch.
 
-Daten und Dokumente: Die Spalte „Diese README“ wurde am 9. September 2026
-anhand einer fixierten Version dieser Datei gemessen (785 Zeilen, 285 Inline-Codes, 89 Tabellenzeilen),
-die seither überarbeitet wurde – mit Ausnahme der Zeilen zu Antigravity und Claude Code,
-die am 26. September anhand der mit Version 1.14.0 veröffentlichten, kürzeren Fassung
-(600 Zeilen, 257 Inline-Codes, 85 Tabellenzeilen) gemessen wurden, sowie der Zeilen zu Claude
-Sonnet 5.5, Haiku 5.5 und Haiku 4.5 über die API, gemessen am 18. Oktober anhand
-derselben Version. Die Spalte „Dichter News-Artikel“ stammt aus dem Testlauf vom
-4. und 5. September mit einem 589 Zeilen langen Artikel, abgesehen von der Grok-Zeile, die am
-9. September anhand einer anderen Ausgabe desselben Newsletters nachgemessen wurde, den Zeilen zu Antigravity und
-Claude Code, gemessen am 26. September am selben Artikel, und diesen drei Claude-Zeilen am 18. Oktober.
-Vollständige Tabellen, Laufzeiten und das Protokoll finden sich unter [Detaillierte Messungen](#detaillierte-messungen).
-
+Daten und Dokumente: Die Spalte „Dieses README“ wurde am 9. September 2026
+an einer eingefrorenen Revision dieser Datei gemessen (785 Zeilen, 285 Inline-Code-Elemente, 89
+Tabellenzeilen), die seitdem überarbeitet wurde — ausgenommen die Zeilen für Antigravity und Claude Code,
+die am 26. September an der mit 1.14.0 veröffentlichten, kürzeren Revision gemessen wurden
+(600 Zeilen, 257 Inline-Code-Elemente, 85 Tabellenzeilen), sowie die Zeilen für Claude
+Sonnet 5.5, Haiku 5.5 und Haiku 4.5 über die API, die am 18. Oktober an
+derselben Revision gemessen wurden. Die Spalte „Dichter Artikel zur Nachrichtenbeobachtung“ stammt aus der Messreihe vom
+4. und 5. September an einem Artikel mit 589 Zeilen, ausgenommen die Zeile für Grok, die am
+9. September an einer anderen Ausgabe derselben Nachrichtenbeobachtung erneut gemessen wurde, die Zeilen für Antigravity und
+Claude Code, die am 26. September am selben Artikel gemessen wurden, und diese drei
+Claude-Zeilen vom 18. Oktober. Die vollständigen Tabellen, die Laufzeiten und das Messprotokoll finden Sie
+unter [Detaillierte Messungen](#detaillierte-messungen).
 ## Alle Optionen
 
-| Option                   | Beschreibung                                                                                                  |
+| Option                   | Beschreibung                                                                                                   |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------- |
-| `--file`                 | Einzelne zu übersetzende Markdown-Datei (Alternative zu `--source_dir`)                                            |
-| `--source_dir`           | Quellverzeichnis mit den Markdown-Dateien (Standard: `content/posts`)                                  |
-| `--target_dir`           | Ausgabeverzeichnis für übersetzte Dateien (Standard: `traductions_en`)                                   |
-| `--source_lang`          | Quellsprache (Standard: `fr`)                                                                                 |
-| `--target_lang`          | Zielsprache (Standard: `en`)                                                                                  |
-| `--model`                | Bestimmtes zu verwendendes Modell                                                                                 |
-| `--eco`                  | Sparsame Modelle verwenden                                                                             |
-| `--use_mistral`          | Mistral AI-API verwenden                                                                                    |
-| `--use_claude`           | Claude-API verwenden                                                                                        |
-| `--use_gemini`           | Gemini-API verwenden                                                                                        |
-| `--use_grok`             | xAI-API (Grok) verwenden — erfordert `XAI_API_KEY`                                                          |
-| `--use_codex`            | Codex-CLI über das Kontingent des ChatGPT-Abonnements verwenden                                                   |
-| `--use_grok_cli`         | Grok-CLI über das Kontingent des Grok-Abonnements verwenden                                                       |
-| `--use_antigravity`      | Antigravity-CLI (`agy`) über das Kontingent des Google AI Pro- oder Ultra-Abonnements verwenden                      |
-| `--use_claude_code`      | Claude Code-CLI (`claude -p`) über das Kontingent des Claude Pro- oder Max-Abonnements verwenden                     |
-| `--use_opencode`         | OpenCode (Open Source) mit dem in OpenCode konfigurierten Provider verwenden; erfordert `--model provider/modèle` |
-| `--use_openrouter`       | OpenRouter verwenden — erfordert `OPENROUTER_API_KEY` und `--model fournisseur/modèle`                         |
-| `--force`                | Erneute Übersetzung erzwingen                                                                                      |
-| `--keep_filename`        | Ursprünglichen Dateinamen beibehalten                                                                         |
-| `--news`                 | Nachrichtenmodus: schützt EN-Zitate, verwaltet Sprachflaggen                                     |
-| `--add_translation_note` | Übersetzungshinweis hinzufügen                                                                               |
-| `--note_position`        | Position des Hinweises: `top`, `bottom` (Standard) oder `both`                                                    |
-| `--note_format`          | Format des Hinweises: `legacy` (Standard, fettgedruckter Absatz) oder `marker`                                           |
-| `--include_model`        | Modellnamen in der Ausgabedatei angeben                                                           |
-| `--reasoning_effort`     | GPT-5.x-Reasoning-Aufwand: `none`/`low`/`medium`/`high`/`xhigh`                                        |
+| `--file`                 | Einzelne zu übersetzende Markdown-Datei (Alternative zu `--source_dir`)                                             |
+| `--source_dir`           | Quellverzeichnis mit den Markdown-Dateien (Standard: `content/posts`)                                   |
+| `--target_dir`           | Ausgabeverzeichnis für die übersetzten Dateien (Standard: `traductions_en`)                                    |
+| `--source_lang`          | Ausgangssprache (Standard: `fr`)                                                                                  |
+| `--target_lang`          | Zielsprache (Standard: `en`)                                                                                   |
+| `--model`                | Bestimmtes zu verwendendes Modell                                                                                  |
+| `--eco`                  | Kostengünstige Modelle verwenden                                                                              |
+| `--use_mistral`          | Die API von Mistral AI verwenden                                                                                     |
+| `--use_claude`           | Die Claude-API verwenden                                                                                         |
+| `--use_gemini`           | Die Gemini-API verwenden                                                                                         |
+| `--use_grok`             | Die xAI-API (Grok) verwenden — erfordert `XAI_API_KEY`                                                           |
+| `--use_codex`            | Die Codex-CLI mit dem Kontingent des ChatGPT-Abonnements verwenden                                                    |
+| `--use_grok_cli`         | Die Grok-CLI mit dem Kontingent des Grok-Abonnements verwenden                                                        |
+| `--use_antigravity`      | Die Antigravity-CLI (`agy`) mit dem Kontingent des Google AI Pro- oder Ultra-Abonnements verwenden                       |
+| `--use_claude_code`      | Die Claude Code-CLI (`claude -p`) mit dem Kontingent des Claude Pro- oder Max-Abonnements verwenden                      |
+| `--use_opencode`         | OpenCode (Open Source) mit dem in OpenCode konfigurierten Anbieter verwenden; erfordert `--model provider/modèle` |
+| `--use_openrouter`       | OpenRouter verwenden — erfordert `OPENROUTER_API_KEY` und `--model fournisseur/modèle`                          |
+| `--force`                | Erneute Übersetzung erzwingen                                                                                       |
+| `--keep_filename`        | Ursprünglichen Dateinamen beibehalten                                                                          |
+| `--news`                 | Nachrichtenmodus: schützt englische Zitate, verwaltet Flaggen nach Sprache                                      |
+| `--add_translation_note` | Einen Übersetzungshinweis hinzufügen                                                                                |
+| `--note_position`        | Position des Hinweises: `top`, `bottom` (Standard) oder `both`                                                     |
+| `--note_format`          | Format des Hinweises: `legacy` (Standard, fettgedruckter Absatz) oder `marker`                                            |
+| `--include_model`        | Modellnamen in den Namen der Ausgabedatei aufnehmen                                                            |
+| `--reasoning_effort`     | Reasoning-Aufwand für GPT-5.x: `none`/`low`/`medium`/`high`/`xhigh`                                         |
 
-Die neun Flags `--use_*` schließen sich gegenseitig aus: Das Kombinieren von zweien wird
+Die neun Flags `--use_*` schließen sich gegenseitig aus: Die Kombination von zwei Flags wird
 abgelehnt.
 
-## Provider
+## Anbieter
 
 ### Per API: OpenAI, Mistral, Claude, Gemini, Grok
 
@@ -241,39 +249,40 @@ aipmt --use_gemini  --source_dir content/fr --target_dir content/ja --target_lan
 aipmt --use_grok    --source_dir content/fr --target_dir content/pt --target_lang pt
 ```
 
-`--eco` wechselt auf die Sparstufe jedes Anbieters.
+`--eco` schaltet bei jedem Anbieter auf die kostengünstige Stufe um.
 
-| Provider    | Qualität (Standard)                                                  | Sparsam (`--eco`) |
+| Anbieter    | Qualität (Standard)                                                     | Kostengünstig (`--eco`)      |
 | ----------- | -------------------------------------------------------------------- | ------------------------- |
 | OpenAI      | `gpt-6.1-terra`                                                      | `gpt-6-luna`              |
 | Claude      | `claude-sonnet-5-5`                                                  | `claude-haiku-5-5`        |
 | Mistral     | `mistral-large-latest`                                               | `mistral-small-latest`    |
 | Gemini      | `gemini-4-hydrogen`                                                  | `gemini-3.1-flash-lite`   |
-| Codex       | `gpt-6.1-sol` (auch `gpt-5.6-sol`, `terra` und `luna` per `--model`) | `gpt-5.6-luna`            |
+| Codex       | `gpt-6.1-sol` (auch `gpt-5.6-sol`, `terra` und `luna` über `--model`) | `gpt-5.6-luna`            |
 | Grok API    | `grok-4.7`                                                           | `grok-4.3`                |
-| Grok CLI    | `grok-4.7`                                                           | ebenso — `--eco` wirkungslos |
-| Antigravity | `gemini-3.8-flash-medium`                                            | `gemini-3.8-flash-low`    |
-| Claude Code | `sonnet`, Aufwand `low`                                              | ebenso — `--eco` wirkungslos |
-| OpenCode    | `--model provider/modèle` erforderlich                                | ebenso — `--eco` wirkungslos |
-| OpenRouter  | `--model fournisseur/modèle` erforderlich                             | ebenso — `--eco` wirkungslos |
+| Grok CLI    | `grok-4.7`                                                           | identisch — `--eco` ohne Wirkung |
+| Antigravity | `gemini-helium-medium`                                               | `gemini-helium-low`       |
+| Claude Code | `sonnet`, Aufwand `low`                                               | identisch — `--eco` ohne Wirkung |
+| OpenCode    | `--model provider/modèle` erforderlich                                | identisch — `--eco` ohne Wirkung |
+| OpenRouter  | `--model fournisseur/modèle` erforderlich                             | identisch — `--eco` ohne Wirkung |
 
-Die Standardeinstellungen folgen der neuesten Generation jedes Anbieters, die vor
-ihrer Übernahme gemessen wurde: GPT-6 bei OpenAI, Gemini 4 Hydrogen bei Google,
-Grok 4.7 bei xAI seit 1.19.0. Frühere Modelle werden über `--model` weiterhin akzeptiert
-(`gpt-5.6-terra`, `gemini-3.8-flash`, `grok-4.6`…), ebenso wie Gemini 4 Argon und Carbon,
-das High-End-Segment von Google. aipmt regelt den Reasoning-Aufwand der GPTs und Groks selbst,
-deaktiviert in `--eco`, und `--reasoning_effort` erzwingt ihn; ein Gemini erhält immer die
-niedrigste Stufe, die es akzeptiert.
-Ein vorübergehender Ausfall der Gemini-API (503, 429, Zeitüberschreitung) wiederholt
-den Aufruf bis zu dreimal nach 10, 20 und 40 Sekunden. Ein unbeantworteter
-Versuch wird nach 5 Minuten abgebrochen und auf dieselbe Weise wiederholt:
-Ein stummer Server führt dazu, dass das Segment nach höchstens etwa zwanzig Minuten
-fehlschlägt, anstatt unbegrenzt zu blockieren.
+Die Standardeinstellungen folgen der neuesten Generation jedes Anbieters, die
+vor ihrer Übernahme vermessen wird: GPT-6 bei OpenAI, Gemini 4 Hydrogen bei Google,
+Grok 4.7 bei xAI seit Version 1.19.0. Ältere Modelle werden weiterhin
+über `--model` akzeptiert (`gpt-5.6-terra`, `gemini-3.8-flash`, `grok-4.6`…), ebenso wie
+Gemini 4 Argon und Carbon, die Spitzenmodelle von Google. aipmt stellt den
+Reasoning-Aufwand von GPT und Grok selbst ein; bei `--eco` ist er deaktiviert,
+und `--reasoning_effort` erzwingt ihn; Gemini erhält stets die niedrigste
+unterstützte Stufe.
+Bei einer vorübergehenden Störung der Gemini-API (503, 429, Zeitüberschreitung) wird
+der Aufruf bis zu dreimal wiederholt, nach 10, 20 und 40 Sekunden. Ein Versuch,
+der ohne Antwort bleibt, wird nach 5 Minuten abgebrochen und anschließend
+ebenso wiederholt: Ein stummer Server lässt das Segment nach höchstens etwa zwanzig Minuten
+fehlschlagen, statt es unbegrenzt zu blockieren.
 
-### Über das ChatGPT-Abonnement: `--use_codex`
+### Mit dem ChatGPT-Abonnement: `--use_codex`
 
-Steuert das offizielle Codex-CLI: Die Übersetzung wird vom Kontingent des
-ChatGPT-Abonnements abgebucht, ohne API-Schlüssel oder nutzungsbasierte Abrechnung.
+Steuert die offizielle Codex-CLI: Die Übersetzung wird vom Kontingent des
+ChatGPT-Abonnements abgezogen, ohne API-Schlüssel oder nutzungsabhängige Abrechnung.
 
 ```bash
 pip install openai-codex-cli-bin   # package officiel OpenAI (~250 Mo), ou : npm install -g @openai/codex
@@ -281,31 +290,31 @@ codex login
 aipmt --use_codex --eco --file README.md --target_dir . --target_lang it
 ```
 
-- Die Binärdatei wird in `CODEX_BIN`, dann in `PATH` und schließlich im Paket
-  `openai-codex-cli-bin` gesucht. `~/.codex/auth.json` wird niemals gelesen.
+- Die Binärdatei wird in `CODEX_BIN` gesucht, danach im `PATH`, anschließend im Paket
+  `openai-codex-cli-bin`. `~/.codex/auth.json` wird niemals gelesen.
 - `OPENAI_API_KEY` und `CODEX_API_KEY` werden aus der Umgebung des
-  Subprozesses entfernt: Ein vorhandener Schlüssel führt niemals zu einem Wechsel zur API.
-- Jedes Segment kostet mindestens eine „Nachricht“ des 5-Stunden-Fensters — zwei,
-  wenn die Validierung fehlschlägt und es wiederholt wird. OpenAI gibt als
-  Schätzung 250–2.000 Nachrichten/5 Std. für `gpt-5.6-luna` (`--eco`) und
-  10–100 für `gpt-5.6-sol` bei einem Plus-Tarif an.
+  Unterprozesses entfernt: Ein vorhandener Schlüssel bewirkt niemals einen Wechsel zur API.
+- Jedes Segment kostet mindestens eine „Nachricht“ im 5-Stunden-Fenster — zwei,
+  wenn die Validierung fehlschlägt und ein erneuter Versuch erfolgt. OpenAI nennt als
+  Schätzung 250–2.000 Nachrichten/5 h für `gpt-5.6-luna` (`--eco`) und
+  10–100 für `gpt-5.6-sol` im Plus-Tarif.
 - `--model gpt-5.6-sol`, der Standard bis Version 1.16.3, `--model gpt-5.6-terra`
   und `--model gpt-5.6-luna` laufen ebenfalls über das Abonnement.
-- Ein 429 des Servers führt nicht zum Verlust der Datei: Codex verbindet sich selbstständig neu,
-  aipmt wartet das Ende der Runde ab, und falls der 429-Fehler bestehen bleibt, startet das Segment
-  nach 30 und dann 60 Sekunden erneut. Ein Modell, zu dem das Konto nicht berechtigt ist, liefert einen 400er-Fehler „model is
-  not supported when using Codex with a ChatGPT account“.
-- Langsamer als eine API, und der Abstand wächst mit der Größe des Dokuments: Bei dieser README
-  betrug der Median 6 Min. 46 Sek. pro Sprache mit `gpt-5.6-sol`, verglichen mit 36 Sek. für
+- Ein 429 vom Server führt nicht zum Verlust der Datei: Codex verbindet sich selbstständig erneut,
+  aipmt wartet das Ende des Durchlaufs ab, und wenn der 429 bestehen bleibt, wird das Segment
+  nach 30 und dann 60 Sekunden erneut gestartet. Ein Modell, für das das Konto nicht berechtigt ist, liefert einen 400 mit der Meldung „Das Modell wird
+  bei der Verwendung von Codex mit einem ChatGPT-Konto nicht unterstützt“.
+- Langsamer als eine API, und der Abstand wächst mit dem Dokument: Bei diesem README
+  liegt der Median mit `gpt-5.6-sol` bei 6 min 46 s pro Sprache, gegenüber 36 s mit
   `gemini-3.7-flash`.
-- In CI abgelehnt (`CI` oder `GITHUB_ACTIONS` definiert): Das Abonnement authentifiziert
-  sich über eine persönliche Sitzungsdatei, die auf einem geteilten Runner
+- In CI abgelehnt (`CI` oder `GITHUB_ACTIONS` gesetzt): Das Abonnement authentifiziert sich
+  über eine persönliche Sitzungsdatei, die auf einem gemeinsam genutzten Runner
   nichts zu suchen hat.
 - Variablen: `CODEX_BIN`, `CODEX_TIMEOUT` (Sekunden pro Segment, Standard 600).
 
-### Über das Grok-Abonnement: `--use_grok_cli`
+### Mit dem Grok-Abonnement: `--use_grok_cli`
 
-Gleiches Prinzip mit dem offiziellen CLI Grok Build über das SuperGrok- oder
+Dasselbe Prinzip mit der offiziellen CLI Grok Build, über das SuperGrok- oder
 X Premium+-Abonnement.
 
 ```bash
@@ -314,25 +323,25 @@ grok login                                      # ou : grok login --device-code
 aipmt --use_grok_cli --file README.md --target_dir . --target_lang pl
 ```
 
-- **Schwächere Isolation als bei Codex.** Die OS-Sandbox von Grok funktioniert
-  auf vielen modernen Linux-Rechnern nicht (AppArmor, Container-Runtime-Sockets),
-  und ein Profil, das nicht angewendet werden kann, startet stillschweigend ohne
-  Isolation. Das Skript fordert daher standardmäßig kein Profil an, meldet dies und
-  stützt sich auf die `--deny`-Regeln des CLI, einschließlich des Catch-All `*` — der einzigen
-  Schicht, die den Start verweigert, anstatt den Schutz unbemerkt aufzuheben.
-  `GROK_TRANSLATE_SANDBOX=read-only` erzwingt die OS-Sandbox, und der Start
-  schlägt fehl, wenn das System dies nicht gewährleisten kann.
-- Das Kontingent gilt wöchentlich, wird mit Chat, Imagine und Voice geteilt, und
-  es gibt keinen Befehl, um es abzufragen: Ein Batch kann die Nutzung für
-  Unterhaltungen unbemerkt aufbrauchen.
+- **Schwächere Isolation als bei Codex.** Die OS-Sandbox von Grok greift
+  auf vielen neueren Linux-Systemen nicht (AppArmor, Sockets der Container-Runtime),
+  und ein nicht anwendbares Profil startet stillschweigend ohne Isolation.
+  Das Skript fordert daher standardmäßig kein Profil an, weist darauf hin und
+  stützt sich auf die `--deny`-Regeln der CLI, darunter die Catch-all-Regel `*` — die einzige
+  Schicht, die den Start verweigert, statt den Schutz ohne Hinweis
+  aufzuheben. `GROK_TRANSLATE_SANDBOX=read-only` verlangt die OS-Sandbox, und der Start
+  schlägt fehl, wenn das System sie nicht gewährleisten kann.
+- Das Kontingent gilt wöchentlich, wird mit Chat, Imagine und Voice geteilt, und kein
+  Befehl kann es auslesen: Eine Stapelverarbeitung kann das Kontingent für Unterhaltungen
+  ohne Hinweis aufbrauchen.
 - Variablen: `GROK_BIN`, `GROK_HOME` (CLI-Verzeichnis, Standard `~/.grok`),
   `GROK_TIMEOUT` (Standard 900), `GROK_TRANSLATE_SANDBOX`.
 
-### Über das Google-Abonnement: `--use_antigravity`
+### Mit dem Google-Abonnement: `--use_antigravity`
 
-Gleiches Prinzip mit `agy`, dem offiziellen CLI von Antigravity: Wer für Google
-AI Pro oder Ultra bezahlt, bei dem wird die Übersetzung vom Kontingent des Abonnements abgebucht,
-anstatt pro Token abgerechnet zu werden. Dies ist der einzige Weg zu diesem Kontingent: Das Gemini-CLI
+Dasselbe Prinzip mit `agy`, der offiziellen Antigravity-CLI: Wer Google
+AI Pro oder Ultra bezahlt, erhält die Übersetzung vom Abonnementkontingent abgezogen,
+statt pro Token abgerechnet zu werden. Dies ist der einzige Zugang zu diesem Kontingent: Gemini CLI
 bedient diese Konten seit dem 18. Juni 2026 nicht mehr
 ([Ankündigung](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)),
 und das Antigravity-SDK akzeptiert nur einen API-Schlüssel oder ein Google Cloud-Projekt.
@@ -344,156 +353,156 @@ aipmt --use_antigravity --file README.md --target_dir . --target_lang en
 agy -p /usage --output-format json   # quota restant, sans en consommer
 ```
 
-- **Kein kostenpflichtiger Pfad bleibt offen.** agy erhält aus Ihrer
-  Umgebung nur eine geschlossene Liste von Variablen — `PATH`, Sprache und Zeitzone,
-  Terminal, Identität, Proxys und Zertifikate, Session-Bus — und keine Schlüssel:
-  Mehrere seiner Variablen schalten einen Aufruf um, ohne etwas anzuzeigen (gemessen:
-  eine sendet das Dokument an ein Drittanbieter-Gateway, eine andere an ein abgerechnetes
-  Google Cloud-Projekt), und eine Ausschlussliste vergaß bei jeder Prüfung welche.
-  Vor jedem Segment muss `agy -p /config`, was kein Kontingent verbraucht, zeigen,
-  dass kostenpflichtige KI-Credits deaktiviert sind, ohne API-Schlüssel oder Google Cloud-Projekt — eine
-  fehlende Einstellung gilt als Ablehnung —, andernfalls wird nichts übersetzt; das Protokoll jedes
-  Aufrufs muss anschließend das Abonnement bestätigen (`authMethod=consumer`), sonst wird die
+- **Kein kostenpflichtiger Zugangsweg bleibt offen.** agy erhält aus Ihrer
+  Umgebung nur eine abschließend festgelegte Liste von Variablen — `PATH`, Sprache und Zeitzone,
+  Terminal, Identität, Proxys und Zertifikate, Sitzungsbus — und keine Schlüssel:
+  Mehrere seiner Variablen leiten einen Aufruf ohne jede Anzeige um (gemessen:
+  Eine sendet das Dokument an ein Gateway eines Drittanbieters, eine andere an ein
+  kostenpflichtiges Google Cloud-Projekt), und bei jeder erneuten Prüfung fehlten welche in der Sperrliste.
+  Vor jedem Segment muss `agy -p /config`, das kein Kontingent verbraucht, zeigen,
+  dass kostenpflichtige KI-Credits deaktiviert sind und weder API-Schlüssel noch Google Cloud-Projekt vorliegen —
+  eine fehlende Einstellung führt zur Ablehnung —, andernfalls wird nichts übersetzt; das Protokoll jedes
+  Aufrufs muss anschließend die Nutzung des Abonnements belegen (`authMethod=consumer`), sonst wird die
   Antwort abgelehnt.
-- **Isolation.** Jeder Aufruf läuft in einem privaten, temporären
-  Home-Verzeichnis mit einem werkzeuglosen Übersetzungsagenten: Ihre agy-Einstellungen, -Regeln,
-  -Plugins, -MCP-Server und -Hooks gelangen nicht dorthin, nichts wird Ihrem
-  Verlauf hinzugefügt, und die Verbindung verbleibt im Schlüsselbund, den aipmt niemals liest.
-  Wenn ein Agent nicht gefunden wird, fällt agy stillschweigend auf seinen Programmieragenten
-  und dessen Werkzeuge zurück: Eine vollständige Protokollzeile muss den korrekten Agenten bestätigen — ein
-  Dokument, das diese Nachricht zitiert, ersetzt dies nicht —, andernfalls erfolgt eine Ablehnung.
-- **Plattformen**: Linux, in einer Sitzung mit Schlüsselbund (D-Bus-Session-Bus,
-  Secret Service); macOS wird akzeptiert, wurde dort jedoch nicht gemessen. Unter
-  Windows abgelehnt, da agy dort die Variablen nicht liest, die jeden Aufruf isolieren,
-  sowie unter Linux ohne Session-Bus — SSH-Sitzung, Container, Server: Dort
-  speichert agy sein Token in einer Datei von `~/.gemini`, die durch die Isolation verborgen wird. Die
-  Ablehnung erfolgt vor jedem Start samt Angabe der Ursache, statt einer einminütigen
-  Wartezeit auf einen Anmeldecode.
-- **Modelle**: die von `agy models`. Bei Gemini-Modellen ist der Aufwand im Namen
-  enthalten (`gemini-3.8-flash-medium`…): Ein Name ohne Suffix wird vor dem Aufruf abgelehnt,
-  und `--reasoning_effort` ist wirkungslos. Standardmäßig `gemini-3.8-flash-medium`,
-  und `gemini-3.8-flash-low` bei `--eco`, seitdem agy Gemini 3.7
-  Flash nicht mehr anbietet; die Messreihe, die den Standard festgelegt hat, ist
-  in [Detaillierte Messungen](#detaillierte-messungen) beschrieben. Gemini 4 Hydrogen
-  (`gemini-4-hydrogen-low`…) teilt sich das Kontingent mit 3.8 Flash und verbraucht
-  mehr davon: 0,95 Punkte des 5-Stunden-Fensters für diese README bei mittlerem
-  Aufwand, verglichen mit 0,32. Claude und GPT-OSS
-  haben ihr eigenes, viel kleineres Kontingent: etwa 1 % des 5-Stunden-Fensters
-  pro gemessenem Aufruf, gegenüber 0,05 % bei Flash. Gemini 4 Argon hat ein
-  eigenes, wöchentliches Kontingent: Diese README verbraucht davon 1,35 %.
-- **Kontingent**: pro Gruppe ein 5-Stunden-Fenster und ein wöchentliches, anteilig
-  nach Token-Kosten. Auf dem Konto des Autors gemessen: etwa
-  16 Punkte des 5-Stunden-Fensters pro Million Quellzeichen bei
-  `gemini-3.8-flash-medium`, 14 bei `gemini-3.7-flash-medium` und 7 bis 8 bei
-  niedrigem Aufwand — eine README mit 40.000 Zeichen kostet somit etwas mehr als einen
-  halben Punkt. Das wöchentliche Limit hängt wiederum von der Tarifstufe ab. Wiederholungsversuche
-  richten sich nach dem, was agy als wiederholbar deklariert; andernfalls wird ein erschöpftes
-  Fenster niemals wiederholt: Jede Datei schlägt fehl bis zu dem Reset,
-  den `/usage` anzeigt.
-- **Langsamer als die API**: Beim dichten Messungsartikel lag der Median bei
-  3 Min. 59 Sek. pro Sprache bei `gemini-3.8-flash-medium` und 3 Min. 14 Sek. bei
-  `gemini-3.7-flash-medium`, verglichen mit 1 Min. 18 Sek. für Gemini 3.7 Flash über die API.
-- **Unterbrechung**: Strg-C oder ein geschlossenes Terminal beenden agy zusammen mit
-  dem Befehl, anstatt es seine Runde auf Kosten Ihres Kontingents beenden zu lassen;
-  das Gleiche gilt für Codex, Grok CLI und OpenCode. Unter `nohup` läuft die Übersetzung weiter.
-- In CI abgelehnt (`CI` oder `GITHUB_ACTIONS` definiert): Die Verbindung liegt in einem
+- **Isolation.** Jeder Aufruf läuft in einem privaten, temporären Home-Verzeichnis
+  mit einem Übersetzungsagenten ohne Tools: Ihre agy-Einstellungen, Regeln,
+  Plugins, MCP-Server und Hooks gelangen nicht hinein, Ihrem Verlauf
+  wird nichts hinzugefügt, und die Anmeldung bleibt im Schlüsselbund, den aipmt niemals liest.
+  Wird ein Agent nicht gefunden, fällt agy stillschweigend auf seinen Coding-Agenten
+  und dessen Tools zurück: Eine vollständige Protokollzeile muss den richtigen Agenten bestätigen — ein
+  Dokument, das diese Meldung zitiert, ersetzt sie nicht —, andernfalls erfolgt eine Ablehnung.
+- **Plattformen**: Linux in einer Sitzung mit Schlüsselbund (D-Bus-Sitzungsbus,
+  Secret Service); macOS wird akzeptiert, wurde dort aber nicht vermessen. Unter
+  Windows abgelehnt, da agy dort die Variablen zur Isolation jedes Aufrufs nicht liest,
+  sowie unter Linux ohne Sitzungsbus — SSH-Sitzung, Container, Server: Dort
+  speichert agy sein Token in einer Datei unter `~/.gemini`, die durch die Isolation ausgeblendet wird. Die
+  Ablehnung erfolgt vor jedem Start mit Angabe des Grundes, statt eine Minute lang
+  auf einen Anmeldecode zu warten.
+- **Modelle**: die von `agy models`. Bei Gemini ist der Aufwand im Namen enthalten
+  (`gemini-helium-medium`…): Ein Name ohne Suffix wird vor dem Aufruf abgelehnt,
+  und `--reasoning_effort` hat keine Wirkung. Standardmäßig `gemini-helium-medium`
+  und `gemini-helium-low` bei `--eco`, seit agy Gemini 3.8
+  Flash nicht mehr anbietet. Am 19. Dezember an diesem README auf Japanisch und Hindi gemessen: sieben
+  von sieben Übersetzungen ohne Abweichung beim Standard, sechs von sieben bei `--eco`, mit einem
+  fettgedruckten Wort als Unterschied. Gemini 4 Hydrogen (`gemini-4-hydrogen-medium`…)
+  teilt dieses Kontingent und verbraucht mehr davon: 1,33 Punkte des
+  5-Stunden-Fensters bei mittlerem Aufwand, gegenüber 0,68. Die teureren Modelle Gemini 4 Neon und Carbon
+  laufen über `--model`, hier ohne Messung. Claude hat ein eigenes, deutlich
+  kleineres Kontingent: etwa 1 % des 5-Stunden-Fensters pro gemessenem Aufruf.
+- **Kontingent**: pro Gruppe ein 5-Stunden-Fenster und ein Wochenfenster,
+  anteilig nach den Tokenkosten. Auf dem Konto des Autors für dieses README
+  mit 62.000 Zeichen gemessen: 0,68 Punkte des 5-Stunden-Fensters bei
+  `gemini-helium-medium`, 0,50 bei `gemini-helium-low`. Das Wochenlimit
+  hängt dagegen von der Tarifstufe ab. Erneute Versuche richten sich danach, was agy als wiederholbar angibt;
+  andernfalls wird bei einem ausgeschöpften Fenster niemals erneut versucht: Jede
+  Datei schlägt bis zum von `/usage` angezeigten Zurücksetzen fehl.
+- **Langsamer als die API**: Bei dem inhaltlich dichten Artikel aus den Messungen beträgt der Median
+  pro Sprache 3 min 59 s mit `gemini-3.8-flash-medium`, dem Standard bis Version 1.19.1,
+  und 3 min 14 s mit `gemini-3.7-flash-medium`, gegenüber 1 min 18 s für Gemini 3.7
+  Flash über die API.
+- **Unterbrechung**: Ctrl-C oder das Schließen des Terminals stoppen agy zusammen mit dem
+  Befehl, statt den Durchlauf weiter auf Ihr Kontingent anzurechnen; dasselbe gilt
+  für Codex, Grok CLI und OpenCode. Unter `nohup` läuft die Übersetzung weiter.
+- In CI abgelehnt (`CI` oder `GITHUB_ACTIONS` gesetzt): Die Anmeldung liegt in einem
   persönlichen Schlüsselbund. Auf einem Runner `--use_gemini` mit `GOOGLE_API_KEY` verwenden.
-- Variablen: `AGY_BIN` (sonst `PATH`, dann `~/.local/bin/agy`),
-  `AGY_TIMEOUT` (Sekunden pro Segment, einschließlich Start, Standard 900).
+- Variablen: `AGY_BIN` (andernfalls der `PATH`, dann `~/.local/bin/agy`),
+  `AGY_TIMEOUT` (Sekunden pro Segment einschließlich Start, Standard 900).
 
-**Nutzungsbedingungen: Sie haften mit Ihrem eigenen Konto.** Die
-[Nutzungsbedingungen von Antigravity](https://antigravity.google/terms) (Abschnitt 6) und dessen
+**Nutzungsbedingungen: Ihr Konto steht auf dem Spiel.** Die
+[Antigravity-Nutzungsbedingungen](https://antigravity.google/terms) (Abschnitt 6) und die
 [FAQ](https://antigravity.google/docs/faq/) untersagen den Zugriff auf den Dienst
-über Drittanbietersoftware mithilfe des Antigravity-Logins — Claude Code,
-OpenClaw und OpenCode werden dort genannt —, andernfalls droht eine Kontosperrung. aipmt
-liest das Token weder aus noch verwendet es dieses wieder: Es startet die offizielle Binärdatei im
+über Drittsoftware mithilfe der Antigravity-Anmeldung — Claude Code,
+OpenClaw und OpenCode werden dort genannt — und sehen dafür eine Kontosperrung vor. aipmt
+liest das Token weder aus noch verwendet es wieder: Es startet die offizielle Binärdatei im
 [Headless-Modus](https://antigravity.google/docs/cli/headless/), den Google
-für Skripte und CI dokumentiert. Ein Google-Mitarbeiter bezeichnete das Ausführen von
-`agy -p` über ein lokales Skript für die eigene Arbeit als „Standard“
-([offizielles Forum, 25. September 2026, unverbindliche Antwort](https://discuss.ai.google.dev/t/is-using-the-official-agy-cli-through-a-local-mcp-server-with-third-party-ai-agents-permitted/184829));
-kein Text regelt den Fall eines distribuierten Werkzeugs wie diesem eindeutig.
+für Skripte und CI dokumentiert. Ein Google-Mitarbeiter bezeichnete es als „üblich“,
+`agy -p` aus einem lokalen Skript für die eigene Arbeit zu starten
+([offizielles Forum, 25. September 2026, nicht rechtsverbindliche Antwort](https://discuss.ai.google.dev/t/is-using-the-official-agy-cli-through-a-local-mcp-server-with-third-party-ai-agents-permitted/184829));
+kein Text klärt den Fall eines verbreiteten Tools wie diesem.
 
-**Nur öffentliche Dokumente.** Gemäß Abschnitt 5 derselben Bedingungen können
-Interaktionen — Prompts, Antworten, Metadaten — zur Verbesserung von
-Google-Produkten und des maschinellen Lernens verwendet und von Menschen
-überprüft werden, auch bei einem kostenpflichtigen Abonnement. Das Opt-out erfolgt über die Einstellung
-`enableTelemetry` mit undokumentierter Wirkung, die aipmt nicht setzt; Ihre agy-Einstellungen
-werden nicht in dessen Isolation übernommen. Verarbeiten Sie darüber keine vertraulichen Inhalte.
-
+**Nur öffentliche Dokumente.** Laut Abschnitt 5 derselben Bedingungen können die
+ausgetauschten Inhalte — Prompts, Antworten, Metadaten — zur Verbesserung der
+Google-Produkte und des maschinellen Lernens verwendet und von Menschen
+gelesen werden, auch bei einem kostenpflichtigen Abonnement. Ein Widerspruch erfolgt über die Einstellung
+`enableTelemetry`, deren Wirkung nicht dokumentiert ist und die aipmt nicht setzt; Ihre
+agy-Einstellungen werden nicht in die isolierte Umgebung übernommen. Lassen Sie darüber keine vertraulichen Inhalte verarbeiten.
 ### Über das Claude-Abonnement: `--use_claude_code`
 
-Dasselbe Prinzip gilt für `claude`, das offizielle CLI von Claude Code, im `-p`-Modus: Wer für Claude Pro oder Max bezahlt, bei dem wird die Übersetzung vom Abonnement-Kontingent abgezogen, anstatt pro Token abgerechnet zu werden. Nicht zu verwechseln mit `--use_claude`, der nach Verbrauch abgerechneten API von Anthropic.
+Dasselbe Prinzip gilt für `claude`, die offizielle CLI von Claude Code, im Modus `-p`: Wer
+Claude Pro oder Max bezahlt, dem wird die Übersetzung vom Kontingent des
+Abonnements abgezogen, statt pro Token abgerechnet zu werden. Nicht zu verwechseln mit
+`--use_claude`, der nutzungsabhängig abgerechneten API von Anthropic.
 
 ```bash
 claude                                   # une fois : /login avec le compte de l'abonnement
 aipmt --use_claude_code --file README.md --target_dir . --target_lang en
 ```
 
-- **Kein kostenpflichtiger Pfad bleibt offen, und jeder Aufruf beweist es.** Claude
-  Code erhält aus Ihrer Umgebung nur eine geschlossene Liste von Variablen – weder
-  API-Schlüssel noch Token, Cloud-Provider oder Marker der Claude-Code-Sitzung,
-  aus der aipmt gestartet wurde. Vor dem ersten Segment muss `claude auth status` die
-  Abonnement-Verbindung ohne Console-Schlüssel anzeigen, und `/usage`, das kein
-  Kontingent verbraucht, muss dies bestätigen; jeder Aufruf bestätigt dies seinerseits in seinem
-  Initialisierungsereignis, andernfalls wird die Antwort abgelehnt.
-- **Deaktivieren Sie die „Extra-Nutzung“** (claude.ai, Einstellungen → Nutzung),
-  damit die Null-Euro-Garantie greift: Wenn sie aktiviert ist, springt sie bei einem erschöpften
-  Zeitfenster ein und rechnet kostenpflichtig ab, ohne einen Fehler anzuzeigen. aipmt stoppt die Übersetzung,
-  sobald der Kontingentbericht eines Aufrufs dies meldet, aber dieser Aufruf ist bereits gezählt.
-- **Geteiltes Kontingent mit Ihren Claude-Code-Sitzungen.** Jeder Aufruf meldet
-  die Auslastung der 5-Stunden- und Wochenfenster; ab 80 %
-  (`AIPMT_CLAUDE_MAX_UTILIZATION`) wird kein weiteres Segment gestartet,
-  um das Kontingent für Ihre reguläre Arbeit nicht aufzubrauchen.
-- **Isolierung.** Jeder Aufruf läuft ohne Tools in einem privaten,
-  temporären Verzeichnis im Modus ohne Anpassungen: Weder Ihre `CLAUDE.md` noch Ihre Plugins,
-  Hooks, MCP-Server oder Einstellungen werden geladen, und nichts aus der Sitzung wird
-  beibehalten. Anhänge sind deaktiviert: Ein `@chemin` in Ihrem Dokument
-  bleibt reiner Text und öffnet keine Datei (gemessen).
-- **Modelle**: `sonnet` standardmäßig, mit Effort `low`, und ebenso in `--eco`:
-  `--eco` ändert auf diesem Pfad nichts. Anhand derselben Dokumente gemessen, ist `haiku`
-  doppelt so langsam – es denkt nach (Reasoning), ohne dass man es daran hindern könnte –, bei
-  kaum geringeren Kosten, und `opus` verweigert biologiebezogene Inhalte (nächster
-  Punkt). Beide bleiben über `--model` zugänglich; diese Aliase folgen dem
-  neuesten Modell ihrer Familie. `fable` und `[1m]`-Varianten werden abgewiesen,
-  da sie kostenpflichtige Credits verbrauchen. `--reasoning_effort` regelt den Effort,
-  von dem eine Übersetzung nicht profitiert: Das gemessene Reasoning ist gleich oder nahezu null.
-- **Opus lehnt bestimmte biologiebezogene Inhalte ab.** Dessen Schutzmechanismen
-  (Guardrails) sind strenger als die von Sonnet, und die Fehlermeldung von Anthropic warnt davor,
-  dass sie „can sometimes flag biology-research-adjacent work“. Gemessen: Eine kurze Notiz
+- **Kein kostenpflichtiger Weg bleibt offen, und jeder Aufruf belegt das.** Claude
+  Code erhält aus Ihrer Umgebung nur eine festgelegte Liste von Variablen — weder
+  API-Schlüssel noch Token, Cloud-Anbieter oder Kennzeichnung der Claude-Code-Sitzung,
+  aus der aipmt gestartet würde. Vor dem ersten Segment muss `claude auth status`
+  die Anmeldung über das Abonnement ohne Console-Schlüssel anzeigen, und `/usage`, das
+  kein Kontingent verbraucht, muss dies bestätigen; jeder Aufruf bestätigt es wiederum in
+  seinem Initialisierungsereignis, andernfalls wird die Antwort abgelehnt.
+- **Deaktivieren Sie „extra usage“** (claude.ai, Einstellungen → Nutzung), damit
+  es bei null Euro bleibt: Ist es aktiviert, übernimmt es bei ausgeschöpftem Zeitfenster und
+  rechnet ab, ohne einen Fehler anzuzeigen. aipmt stoppt die Übersetzung, sobald die
+  Kontingentmeldung eines Aufrufs dies anzeigt, aber dieser Aufruf ist bereits angerechnet.
+- **Gemeinsames Kontingent mit Ihren Claude-Code-Sitzungen.** Jeder Aufruf meldet
+  die Auslastung des 5-Stunden-Fensters und des Wochenfensters; oberhalb von 80 %
+  (`AIPMT_CLAUDE_MAX_UTILIZATION`) wird kein weiteres Segment gestartet, damit
+  das für Ihre Arbeit benötigte Kontingent nicht aufgebraucht wird.
+- **Abschottung.** Jeder Aufruf läuft ohne Tools in einem privaten,
+  temporären Verzeichnis und ohne Anpassungen: Weder Ihre `CLAUDE.md` noch Ihre Plugins,
+  Hooks, MCP-Server oder Einstellungen werden geladen, und von der
+  Sitzung wird nichts aufbewahrt. Anhänge sind deaktiviert: Ein `@chemin` in Ihrem Dokument
+  bleibt Text und öffnet keine Datei (gemessen).
+- **Modelle**: Standardmäßig `sonnet` mit dem Aufwand `low`, auch in `--eco`:
+  `--eco` ändert auf diesem Weg nichts. Bei Messungen mit denselben Dokumenten ist `haiku`
+  doppelt so langsam — es führt Reasoning aus, ohne dass sich dies verhindern lässt — bei
+  nur geringfügig niedrigeren Kosten, und `opus` lehnt biologische Inhalte ab (nächster
+  Punkt). Beide bleiben über `--model` verfügbar; diese Aliase folgen dem
+  neuesten Modell ihrer Familie. `fable` und die Varianten `[1m]` werden abgelehnt,
+  weil sie kostenpflichtige Credits verwenden. `--reasoning_effort` regelt den Aufwand,
+  von dem eine Übersetzung nicht profitiert: Das gemessene Reasoning liegt bei null oder fast null.
+- **Opus lehnt bestimmte biologische Inhalte ab.** Seine Schutzmechanismen sind
+  strenger als die von Sonnet, und die Fehlermeldung von Anthropic weist darauf hin, dass sie
+  „gelegentlich auch Arbeiten mit Bezug zur biologischen Forschung markieren können“. Gemessen: Eine Kurzmeldung
   über 279 generierte Moleküle führte dazu, dass der Artikel in allen vierzehn
-  Sprachen abgelehnt wurde. Nichts wird geschrieben: aipmt weist die abgeschnittene Antwort zurück,
-  benennt die Guardrails und empfiehlt `--model sonnet`.
-- In CI (`CI` oder `GITHUB_ACTIONS` definiert) und unter Windows abgelehnt (nicht gemessen).
-- Variablen: `AIPMT_CLAUDE_BIN` (andernfalls `PATH`, dann `~/.local/bin/claude`),
+  Sprachen abgelehnt wurde. Es wird nichts geschrieben: aipmt lehnt die abgeschnittene Antwort ab, benennt die
+  Schutzmechanismen und empfiehlt `--model sonnet`.
+- In CI abgelehnt (`CI` oder `GITHUB_ACTIONS` gesetzt) sowie unter Windows (nicht gemessen).
+- Variablen: `AIPMT_CLAUDE_BIN` (sonst `PATH`, danach `~/.local/bin/claude`),
   `AIPMT_CLAUDE_TIMEOUT` (Sekunden pro Segment, Standard 900),
-  `AIPMT_CLAUDE_MAX_UTILIZATION` (Standard 0.8), `CLAUDE_CONFIG_DIR` (das Claude-Code-Konto,
-  niemals aus einer Projekt-`.env` übernommen); Arbeitsverzeichnisse unter
+  `AIPMT_CLAUDE_MAX_UTILIZATION` (Standard 0,8), `CLAUDE_CONFIG_DIR` (das Konto von
+  Claude Code, niemals aus einer projektbezogenen `.env` übernommen); Arbeitsverzeichnisse unter
   `XDG_CACHE_HOME/aipmt/claude-code` (Standard `~/.cache`).
 
-**Nutzungsbedingungen: Sie haften mit Ihrem eigenen Konto.** Die
-[rechtliche Seite von Claude Code](https://code.claude.com/docs/en/legal-and-compliance)
-verbietet es nicht, dass „an end user from signing in to the unmodified Claude Code binary
-with their own Claude subscription“: Genau das tut aipmt, indem es die
-offizielle Binärdatei startet und das Token niemals ausliest. Anthropic „does not permit
-third-party developers […] to route requests through Free, Pro, or Max plan
-credentials on behalf of their users“, bevorzugt den API-Schlüssel für
-Drittanbieter-Tools, „including open-source projects“, und behält sich das Recht vor, deren Nutzung
-über kostenpflichtige Credits abzurechnen
+**Nutzungsbedingungen: Sie tragen die Verantwortung für Ihr Konto.** Die
+[rechtlichen Hinweise zu Claude Code](https://code.claude.com/docs/en/legal-and-compliance)
+untersagen es nicht, „dass sich ein Endnutzer mit seinem eigenen Claude-Abonnement bei der unveränderten Claude-Code-Binärdatei
+anmeldet“: Genau das tut aipmt, das die
+offizielle Binärdatei startet und den Token niemals liest. Anthropic „gestattet es
+Drittentwicklern […] jedoch nicht, Anfragen im Namen ihrer Nutzer über Zugangsdaten
+von Free-, Pro- oder Max-Tarifen weiterzuleiten“, bevorzugt für Tools
+von Drittanbietern den API-Schlüssel, „einschließlich Open-Source-Projekten“, und behält sich vor, deren
+Nutzung von kostenpflichtigen Credits abzuziehen
 ([Claude-Hilfe](https://support.claude.com/en/articles/13189465-logging-in-to-your-claude-account)).
-Kein Text regelt eindeutig den Fall eines verteilten Tools, das die Binärdatei startet.
+Kein Text klärt den Fall eines verbreiteten Tools, das die Binärdatei startet.
 
 **Daten**: Bei Free-, Pro- und Max-Konten gilt das Modelltraining
 auch für Claude Code, wenn die Datenschutzeinstellung dies erlaubt
 ([Datenseite](https://code.claude.com/docs/en/data-usage)). aipmt speichert
-keine lokalen Transkriptionen (`--no-session-persistence`). Übertragen Sie darüber
+keine lokalen Transkripte (`--no-session-persistence`). Übermitteln Sie darüber
 keine vertraulichen Inhalte.
 
-### Zum Anbieter der Wahl: `--use_opencode`
+### Zum Anbieter Ihrer Wahl: `--use_opencode`
 
-[OpenCode](https://opencode.ai) ist ein quelloffener Code-Agent (MIT), der
+[OpenCode](https://opencode.ai) ist ein Open-Source-Code-Agent (MIT), der
 Anfragen an die darin konfigurierten Anbieter weiterleitet: API-Schlüssel, Abonnement,
-OpenCode-Zen-Gateway (kostenlose Modelle ohne Konto) oder lokales Modell. Hier
-wurden zwei Pfade durchgängig gemessen: Zen und Ollama.
+OpenCode-Zen-Gateway (kostenlose Modelle, ohne Konto) oder lokales Modell. Zwei
+Wege wurden hier durchgängig gemessen: Zen und Ollama.
 
 ```bash
 curl -fsSL https://opencode.ai/install | bash   # ou : npm install -g opencode-ai
@@ -508,44 +517,44 @@ aipmt --use_opencode --model ollama/qwen2.5:7b --file README.md --target_dir . -
 aipmt --use_opencode --model github-copilot/gpt-5 --file README.md --target_dir . --target_lang ja
 ```
 
-`--model` ist obligatorisch: Ohne diese Angabe würde OpenCode auf ein kostenloses Modell
-zurückgreifen, dessen Konversationen zum Training verwendet werden können – und diese Entscheidung wird nicht
-für Sie getroffen.
+`--model` ist erforderlich: Ohne diese Angabe würde OpenCode auf ein kostenloses Modell
+zurückfallen, dessen Unterhaltungen für das Training verwendet werden können, und diese Entscheidung wird
+Ihnen nicht abgenommen.
 
-Isolierung bei jedem Aufruf:
+Abschottung bei jedem Aufruf:
 
 - Eine Inline-Konfiguration mit Vorrang vor Ihrer eigenen definiert einen Agenten `aipmt`,
-  dessen Tools alle abgelehnt werden (`permission: { "*": "deny" }`), Session-Sharing
-  deaktiviert, `--pure`, niemals `--auto`;
-- Leeres temporäres Arbeitsverzeichnis, `OPENCODE_DISABLE_PROJECT_CONFIG` und
-  `OPENCODE_DISABLE_CLAUDE_CODE` angelegt – ohne diese fügt OpenCode die
-  `AGENTS.md` des aktuellen Verzeichnisses sowie `~/.claude/CLAUDE.md` in den Prompt ein. Die
-  globale `~/.config/opencode/AGENTS.md` wird weiterhin eingefügt; OpenCode bietet keine
-  Möglichkeit, dies zu verhindern;
-- Ausgabevertrag: Exit-Code 0, kein `error`-Ereignis, kein Tool-Aufruf,
-  letzter Schritt als `stop`, nicht-leerer Text und der Agent `aipmt`
-  tatsächlich geladen – ein unbekanntes `--agent` lässt OpenCode nicht scheitern, sondern
+  dessen sämtliche Tools verweigert werden (`permission: { "*": "deny" }`), mit deaktivierter
+  Sitzungsfreigabe, `--pure`, niemals `--auto`;
+- leeres, temporäres Arbeitsverzeichnis, `OPENCODE_DISABLE_PROJECT_CONFIG` und
+  `OPENCODE_DISABLE_CLAUDE_CODE` gesetzt — ohne sie fügt OpenCode die
+  `AGENTS.md` des aktuellen Verzeichnisses und `~/.claude/CLAUDE.md` in den Prompt ein. Die
+  globale `~/.config/opencode/AGENTS.md` wird weiterhin eingefügt, OpenCode erlaubt nicht,
+  sie auszuschließen;
+- Ausgabevertrag: Rückgabecode 0, kein Ereignis `error`, kein
+  Tool-Aufruf, letzter Schritt in `stop`, nicht leerer Text und der Agent `aipmt`
+  tatsächlich geladen — ein unbekanntes `--agent` lässt OpenCode nicht scheitern, es
   fällt stillschweigend auf den Coding-Agenten zurück;
-- Es wird kein Schlüssel von `aipmt` übermittelt, außer `OPENCODE_API_KEY`, dem Schlüssel
-  von OpenCode selbst. Anbieter werden in OpenCode konfiguriert, nicht im
-  `.env` von `aipmt`.
+- kein Schlüssel aus `aipmt` wird übergeben, außer `OPENCODE_API_KEY`, dem Schlüssel
+  von OpenCode selbst. Die Anbieter werden in OpenCode konfiguriert, nicht in
+  der `.env` von `aipmt`.
 
-Wissenswert:
+Wissenswertes:
 
-- Die kostenlosen Zen-Modelle unterliegen Änderungen mit undokumentierten Limits, und
-  ihre Konversationen können für das Training verwendet werden: geeignet für öffentliche
-  Dokumentation, nicht für vertrauliche Inhalte.
-- Ein lokales Modell muss mindestens 16k Token Kontext bieten, da die Segmente
-  bis zu 16.000 Zeichen umfassen. Ollama konfiguriert oft 4.096: Nutzen Sie
+- Die kostenlosen Modelle von Zen wechseln, haben undokumentierte Limits, und
+  ihre Unterhaltungen können für das Training verwendet werden: für öffentliche
+  Dokumentation geeignet, nicht für private Inhalte.
+- Ein lokales Modell muss mindestens 16 k Tokens Kontext bieten, da die Segmente
+  bis zu 16.000 Zeichen umfassen. Ollama konfiguriert häufig 4.096: Verwenden Sie
   ein `Modelfile` mit `PARAMETER num_ctx 32768`.
-- `--eco` ist wirkungslos; `--reasoning_effort` wird unverändert als
+- `--eco` hat keine Wirkung; `--reasoning_effort` wird unverändert als
   `--variant` von OpenCode übergeben.
 - OpenCode protokolliert jede Sitzung in `~/.local/share/opencode/`.
-- Variablen: `OPENCODE_BIN` (andernfalls `PATH`, dann `~/.opencode/bin/opencode`),
+- Variablen: `OPENCODE_BIN` (sonst `PATH`, danach `~/.opencode/bin/opencode`),
   `OPENCODE_TIMEOUT` (Sekunden pro Segment, Standard 600). `OPENCODE_CONFIG`
   wird unverändert an OpenCode übergeben.
 
-Beispiel für ein lokales Modell über Ollama in `~/.config/opencode/opencode.json`:
+Beispiel für ein lokales Modell über Ollama, in `~/.config/opencode/opencode.json`:
 
 ```bash
 ollama pull gpt-oss:20b
@@ -573,33 +582,33 @@ ollama create gpt-oss-20b-32k -f gpt-oss-20b-32k.Modelfile
 }
 ```
 
-`reasoningEffort: "none"` deaktiviert das Reasoning (Nachdenken), das Ollama bei diesen
-Modellen standardmäßig aktiviert und das eine Modelfile-Konfigurationsdatei nicht abschalten kann. Gemessen an einem Satz
-aus sechs Wörtern: 919 Reasoning-Tokens und 68 Sekunden ohne diese Option, 9 Tokens mit.
+`reasoningEffort: "none"` schaltet das Reasoning ab, das Ollama bei diesen
+Modellen standardmäßig aktiviert und das ein Modelfile nicht deaktivieren kann. Gemessen an einem Satz mit
+sechs Wörtern: 919 Reasoning-Tokens und 68 Sekunden ohne die Option, 9 Tokens mit ihr.
 
 ### Zu mehr als 400 Modellen: `--use_openrouter`
 
-OpenRouter ist ein nach Verbrauch über ein zentrales Guthaben abgerechneter Router vor von
-Drittanbietern gehosteten Modellen – einschließlich der offenen chinesischen Modelle, die kein
-anderer Provider hier anbietet.
+OpenRouter ist ein nutzungsabhängig abgerechneter Router mit einem einzigen Guthaben für
+von Drittanbietern gehostete Modelle — darunter offene chinesische Modelle, die hier kein
+anderer Provider anbietet.
 
 ```bash
 aipmt --use_openrouter --model z-ai/glm-5.2 --file README.md --target_dir . --target_lang en
 ```
 
-`--model` ist obligatorisch. Ein Preflight-Check, der vor jeglicher Abrechnung ausgeführt wird, regelt
+`--model` ist erforderlich. Ein Preflight, der vor jeglicher Abrechnung ausgeführt wird, regelt
 zwei Besonderheiten des Routings:
 
-- **Dasselbe Modell wird von Dutzenden Hostern mit unterschiedlichen Limits
-  bereitgestellt** – bei `z-ai/glm-5.3-flash` 23 Hoster, darunter einer mit einem Limit von
-  2.048 Output-Tokens. Der Preflight liest `/api/v1/models/{modèle}/endpoints`,
-  schließt Hoster mit weniger als 8.000 Output-Tokens oder mit herabgesetztem Status aus und
-  pinnt die übrigen mit `allow_fallbacks: false` fest.
-- **Reasoning wird zum Ausgabetarif abgerechnet** – 107 Tokens gegenüber 2 bei
-  einer „OK“-Antwort von `z-ai/glm-5.2`. Es ist standardmäßig deaktiviert; Modelle,
-  die es erzwingen, erhalten den niedrigsten von ihnen akzeptierten Effort, da der Katalogstandard
-  die Ausgabe vor dem Ende der Übersetzung sättigen könnte.
-  `--reasoning_effort` bleibt vorrangig.
+- **Dasselbe Modell wird von Dutzenden Hostern mit unterschiedlichen
+  Obergrenzen bereitgestellt** — bei `z-ai/glm-5.3-flash` sind es 23 Hoster, davon einer mit einer Begrenzung auf
+  2.048 Ausgabe-Tokens. Der Preflight liest `/api/v1/models/{modèle}/endpoints`,
+  schließt Hoster mit weniger als 8.000 Ausgabe-Tokens oder beeinträchtigtem Status aus und
+  legt die übrigen mit `allow_fallbacks: false` fest.
+- **Reasoning wird zum Ausgabetarif abgerechnet** — 107 Tokens gegenüber 2 bei
+  einer „OK“-Antwort von `z-ai/glm-5.2`. Es ist standardmäßig abgeschaltet; Modelle,
+  die es erzwingen, erhalten den niedrigsten von ihnen akzeptierten Aufwand, da die Standardeinstellung des
+  Katalogs das Ausgabelimit vor dem Ende der Übersetzung ausschöpfen kann.
+  `--reasoning_effort` hat weiterhin Vorrang.
 
 ```
 → OpenRouter : 30 hébergeur(s) épinglé(s) sur 33, contexte 1048576 tokens,
@@ -607,13 +616,13 @@ zwei Besonderheiten des Routings:
 ```
 
 - Das Kontextfenster stammt aus dem Katalog. Ein Modell mit weniger als 16.400 Tokens wird
-  vor jedem Aufruf abgelehnt: 8.400 für Prompt und Segment, mindestens
-  8.000 für die Ausgabe.
-- Ein im Katalog fehlender Slug, ein nicht erreichbarer Katalog oder das Fehlen eines
-  Hosters, der das Limit einhält, brechen den Befehl ab.
+  vor jedem Aufruf abgelehnt: 8.400 für Prompt und Segment, mindestens 8.000 für die
+  Ausgabe.
+- Ein nicht im Katalog vorhandener Slug, ein nicht erreichbarer Katalog oder das Fehlen
+  eines Hosters, der die Obergrenze einhält, stoppen den Befehl.
 - `finish_reason=length` mit leerer Ausgabe bedeutet, dass das Budget durch
-  Reasoning aufgebraucht wurde, nicht durch eine Kürzungsbeschränkung: Die Meldung unterscheidet dies.
-- `--eco` ist wirkungslos.
+  Reasoning verbraucht wurde, keine Abschneidung: Die Meldung unterscheidet dies.
+- `--eco` hat keine Wirkung.
 - Variablen: `OPENROUTER_API_KEY` (<https://openrouter.ai/keys>),
   `OPENROUTER_BASE_URL` (Standard `https://openrouter.ai/api/v1`, `https://`
   erforderlich), `OPENROUTER_TIMEOUT` (Standard 900), `OPENROUTER_PREFLIGHT_TIMEOUT`
@@ -621,13 +630,13 @@ zwei Besonderheiten des Routings:
 
 ### Übersetzungshinweis
 
-`--add_translation_note` fügt einen Hinweis hinzu: als `bottom` (Standard), `top` (nach dem
-Frontmatter) oder `both` (`--note_position`), im Format `legacy` (fetter
+`--add_translation_note` fügt einen Hinweis ein, in `bottom` (Standard), `top` (nach dem
+Front Matter) oder `both` (`--note_position`), im Format `legacy` (fett gedruckter
 Absatz, Standard) oder `marker` (`--note_format`). Das Format `marker` ist eine
 unsichtbare Markdown-Referenzdefinition,
 `[ai-translation-note-<placement>]: <> "v=1 source=… target=… model=… date=…"`,
-gefolgt von einem fetten Zitat: lesbar auf GitHub, beim Build durch ein
-Remark-Plugin nutzbar.
+gefolgt von einem fett gedruckten Zitat: auf GitHub lesbar und beim Build durch ein
+remark-Plugin auswertbar.
 
 ```bash
 aipmt --file article.mdx --target_lang en --add_translation_note --note_format marker --note_position top
@@ -635,164 +644,163 @@ aipmt --file article.mdx --target_lang en --add_translation_note --note_format m
 
 ## Detaillierte Messungen
 
-Alle Messungen sind tatsächlich mit `aipmt` durchgeführte Übersetzungen in
+Alle Messungen sind tatsächlich mit `aipmt` ausgeführte Übersetzungen in
 vierzehn Sprachen: en, es, de, it, pt, nl, pl, sv, ro, ja, ko, zh, ar, hi.
-**Geschrieben** zählt die Dateien, die die Guardrails passieren ließen; **Ohne
-Abweichung** diejenigen, bei denen `scripts/compare_structure.py` nichts beanstandet – gleiche Anzahl von
-Abschnitten, Untertiteln, Links, unterschiedlichen URLs, Codeblöcken,
-Inline-Codes, Tabellenzeilen, Zitatblöcken und fettgedruckten Wörtern.
+**Geschrieben** zählt die Dateien, die die Prüfungen bestanden haben; **Ohne
+Abweichung** diejenigen, bei denen `scripts/compare_structure.py` nichts feststellt — gleiche Anzahl von
+Abschnitten, Unterüberschriften, Links, unterschiedlichen URLs, Codeblöcken,
+Inline-Codes, Tabellenzeilen, Zitatblöcken und fett gedruckten Wörtern.
 
 „Ohne Abweichung“ bedeutet „nichts erkannt“, nicht „identisch“: Der Vergleicher
-zählt Elemente, ohne deren Inhalt zu lesen. Er meldet weder eine gelöschte
-Überschrift der Ebene 4 noch den ersetzten Text eines Inline-Codes, eine vertauschte
-Flagge oder einen internen Link, der mit einer überflüssigen Klammer gerendert wurde
-(`[texte]((#ancre))`) und nirgendwo mehr hinführt – und er bewertet die
+zählt Elemente, ohne ihren Inhalt zu lesen. Er meldet weder eine entfernte Überschrift der
+Ebene 4 noch ersetzten Inline-Code-Text, eine ausgetauschte
+Flagge oder einen internen Link mit einer überzähligen Klammer,
+`[texte]((#ancre))`, der nirgendwo mehr hinführt — und er beurteilt die
 Sprache nicht.
 
-### Dichter Rechercheartikel, Modus `--news`
+### Umfangreicher Nachrichtenartikel, Modus `--news`
 
-Eine Ausgabe des [KI-Radars von jls42.org](https://jls42.org/fr/news):
-589 Zeilen, 140 Links, 21 Abschnitte, 3 geschützte englische Zitate. Kampagne
+Eine Ausgabe der [KI-Nachrichten von jls42.org](https://jls42.org/fr/news):
+589 Zeilen, 140 Links, 21 Abschnitte, 3 geschützte englische Zitate. Messreihe
 vom 4. und 5. September 2026.
 
-| Modell                                          | Zugriff            | Geschrieben | Ohne Abweichung | Median/Sprache |
-| ----------------------------------------------- | ------------------ | ----------- | --------------- | -------------- |
-| `gemini-3.7-flash`                              | Google-API         | 14/14       | ✅ **14/14**    | 1 Min. 18 s    |
-| `gemini-3.8-flash-medium` (`--use_antigravity`) | Google-Abonnement  | 14/14       | ✅ **14/14**    | 3 Min. 59 s    |
-| `gemini-3.7-flash-medium` (`--use_antigravity`) | Google-Abonnement  | 14/14       | ✅ **14/14**    | 3 Min. 14 s    |
-| `claude-sonnet-5-5`                             | Anthropic-API      | 14/14       | ✅ **14/14**    | 3 Min. 37 s    |
-| `gpt-5.6-sol` (`--use_codex`)                   | ChatGPT-Abonnement | 14/14       | ✅ **14/14**    | 11 Min. 28 s   |
-| `z-ai/glm-5.2`                                  | OpenRouter         | 14/14       | ✅ **14/14**    | 5 Min. 37 s    |
-| `qwen/qwen3.8-flash`                            | OpenRouter         | 14/14       | ✅ **14/14**    | 26 Min. 23 s   |
-| `sonnet` (`--use_claude_code`)                  | Claude-Abonnement  | 14/14       | ⚠️ 13/14        | 6 Min. 49 s    |
-| `claude-sonnet-5`                               | Anthropic-API      | 14/14       | ⚠️ 11/14        | 6 Min. 31 s    |
-| `haiku` (`--use_claude_code`)                   | Claude-Abonnement  | 14/14       | ⚠️ 11/14        | 15 Min. 54 s   |
-| `claude-haiku-5-5`                              | Anthropic-API      | 14/14       | ⚠️ 11/14        | 2 Min. 54 s    |
-| `claude-haiku-4-5`                              | Anthropic-API      | 14/14       | ⚠️ 7/14         | 6 Min. 00 s    |
-| `opencode/mimo-v2.5-free`                       | OpenCode Zen       | 13/14       | ❌ 11/14        | 9 Min. 27 s    |
-| `qwen/qwen3.7-flash`                            | OpenRouter         | 13/14       | ❌ 8/14         | 10 Min. 09 s   |
-| `ollama/gpt-oss-20b-32k`                        | lokal              | 10/14       | ❌ 7/14         | 12 Min. 39 s   |
-| `mistral-large-latest`                          | Mistral-API        | 11/14       | ❌ 5/14         | 5 Min. 32 s    |
-| `deepseek/deepseek-v4-flash-0731`               | OpenRouter         | 4/14        | ❌ 3/14         | 37 Min. 27 s   |
-| `grok-4.6` (`--use_grok_cli`)                   | Grok-Abonnement    | 1/14        | ❌ 1/14         | 23 Min. 11 s   |
-| `opus` (`--use_claude_code`)                    | Claude-Abonnement  | 0/14        | ❌ 0/14         | —              |
+| Modell                                          | Zugang              | Geschrieben | Ohne Abweichung   | Median/Sprache |
+| ----------------------------------------------- | ------------------ | ------- | ------------ | -------------- |
+| `gemini-3.7-flash`                              | Google-API         | 14/14   | ✅ **14/14** | 1 min 18 s     |
+| `gemini-3.8-flash-medium` (`--use_antigravity`) | Google-Abonnement  | 14/14   | ✅ **14/14** | 3 min 59 s     |
+| `gemini-3.7-flash-medium` (`--use_antigravity`) | Google-Abonnement  | 14/14   | ✅ **14/14** | 3 min 14 s     |
+| `claude-sonnet-5-5`                             | Anthropic-API      | 14/14   | ✅ **14/14** | 3 min 37 s     |
+| `gpt-5.6-sol` (`--use_codex`)                   | ChatGPT-Abonnement | 14/14   | ✅ **14/14** | 11 min 28 s    |
+| `z-ai/glm-5.2`                                  | OpenRouter         | 14/14   | ✅ **14/14** | 5 min 37 s     |
+| `qwen/qwen3.8-flash`                            | OpenRouter         | 14/14   | ✅ **14/14** | 26 min 23 s    |
+| `sonnet` (`--use_claude_code`)                  | Claude-Abonnement  | 14/14   | ⚠️ 13/14     | 6 min 49 s     |
+| `claude-sonnet-5`                               | Anthropic-API      | 14/14   | ⚠️ 11/14     | 6 min 31 s     |
+| `haiku` (`--use_claude_code`)                   | Claude-Abonnement  | 14/14   | ⚠️ 11/14     | 15 min 54 s    |
+| `claude-haiku-5-5`                              | Anthropic-API      | 14/14   | ⚠️ 11/14     | 2 min 54 s     |
+| `claude-haiku-4-5`                              | Anthropic-API      | 14/14   | ⚠️ 7/14      | 6 min 00 s     |
+| `opencode/mimo-v2.5-free`                       | OpenCode Zen       | 13/14   | ❌ 11/14     | 9 min 27 s     |
+| `qwen/qwen3.7-flash`                            | OpenRouter         | 13/14   | ❌ 8/14      | 10 min 09 s    |
+| `ollama/gpt-oss-20b-32k`                        | lokal              | 10/14   | ❌ 7/14      | 12 min 39 s    |
+| `mistral-large-latest`                          | Mistral-API        | 11/14   | ❌ 5/14      | 5 min 32 s     |
+| `deepseek/deepseek-v4-flash-0731`               | OpenRouter         | 4/14    | ❌ 3/14      | 37 min 27 s    |
+| `grok-4.6` (`--use_grok_cli`)                   | Grok-Abonnement    | 1/14    | ❌ 1/14      | 23 min 11 s    |
+| `opus` (`--use_claude_code`)                    | Claude-Abonnement  | 0/14    | ❌ 0/14      | —              |
 
-Grok wurde am 9. September anhand einer anderen Ausgabe desselben Radars
-(356 Zeilen) erneut gemessen: 9 von 14 Sprachen geschrieben, 8 ohne Abweichung. Diese Zahl steht
-in der Haupttabelle. Drei unterbrochene Kampagnen sind nicht
-aufgeführt: `qwen3.5-27b` (9 Sprachen) und `kimi-k2.6` (4) mangels Guthaben sowie
-`z-ai/glm-5.3-flash`, dessen zwei Fehlschläge auf eine Reasoning-Einstellung
-zurückzuführen waren, die der Provider seither korrigiert. Die OpenRouter-Zeilen wurden mit den
+Grok wurde am 9. September mit einer anderen Ausgabe derselben Nachrichten
+(356 Zeilen) erneut gemessen: 9 von 14 Sprachen geschrieben, 8 ohne Abweichung. Diese Zahl
+steht in der Übersichtstabelle am Anfang. Drei abgebrochene Messreihen sind nicht
+aufgeführt: `qwen3.5-27b` (9 Sprachen) und `kimi-k2.6` (4) wegen fehlenden Guthabens,
+`z-ai/glm-5.3-flash`, dessen beide Fehlschläge auf eine Reasoning-Einstellung zurückgingen,
+die der Provider inzwischen korrigiert. Die OpenRouter-Zeilen wurden mit den
 Standardeinstellungen des Routers vor `--use_openrouter` gemessen; `z-ai/glm-5.2`,
-mit dem mitgelieferten Provider erneut gemessen, liefert dasselbe Ergebnis von 14/14. Die Zahlen wurden
+mit dem ausgelieferten Provider erneut gemessen, liefert dieselben 14/14. Die Zahlen wurden
 am 10. September mit dem aktuellen Vergleicher neu berechnet: `qwen3.8-flash` und
-`qwen3.7-flash` gewinnen jeweils eine Sprache gegenüber der ersten
-Veröffentlichung hinzu, die übrigen bleiben unverändert.
+`qwen3.7-flash` gewinnen gegenüber der ersten Veröffentlichung jeweils eine Sprache hinzu,
+die übrigen bleiben unverändert.
 
-Die `--use_antigravity`-Zeilen wurden am 26. September am selben
-Artikel gemessen, vier Übersetzungen parallel: `gemini-3.7-flash-medium` am Vormittag,
+Die Zeilen `--use_antigravity` wurden am 26. September mit demselben
+Artikel gemessen, mit vier parallelen Übersetzungen: `gemini-3.7-flash-medium` am Vormittag,
 `gemini-3.8-flash-medium` am Nachmittag. Im Englischen entfernte jedes Modell selbst
-die drei Zeilen der französischen Übersetzung unter den Zitaten, ohne eine Flagge zu erfinden,
-und die englischen Zitate blieben intakt: Die Fallback-Bereinigung musste
-nicht eingreifen. Bei `--eco` (`gemini-3.7-flash-low`), bei nur vier Sprachen
-(en, ja, ar, hi): 4 von 4 geschrieben, alle ohne Abweichung, Median von 1 Min. 52 s.
-Gegenprobe am selben Tag an einer neueren Ausgabe des Radars vom
-25. September (438 Zeilen, 2 englische Zitate), außerhalb des
+die drei französischen Übersetzungszeilen unter den Zitaten, ohne eine
+Flagge zu erfinden, und die englischen Zitate sind unverändert: Die Bereinigung als Fallback musste
+nichts tun. In `--eco` (`gemini-3.7-flash-low`), mit nur vier Sprachen
+(en, ja, ar, hi): 4 von 4 geschrieben, alle ohne Abweichung, 1 min 52 s
+Median. Gegenprobe am selben Tag mit einer neueren Nachrichtenausgabe,
+der vom 25. September (438 Zeilen, 2 englische Zitate), außerhalb des
 Blogs durch `gemini-3.7-flash-medium` übersetzt: 14 von 14 geschrieben, alle ohne Abweichung, 87 bis
 128 s pro Sprache.
 
-Die `--use_claude_code`-Zeilen wurden am 26. September am selben
-Artikel gemessen, vier Übersetzungen parallel, mit Effort `low`. Mit `sonnet` sind die
-englischen Zitate in allen vierzehn Sprachen intakt, und im Englischen entfernte das
-Modell selbst die französischen Übersetzungszeilen, ohne eine Flagge zu
-erfinden. `opus` hat keine einzige Sprache geschrieben: In jeder Sprache stoppten seine Guardrails
-die Antwort beim letzten Segment aufgrund einer Kurzmeldung über 279 Moleküle,
-die für eine Bindungsstelle generiert wurden. Einzeln gesendet wird diese Kurzmeldung
-unter der Kategorie „Bio“ abgelehnt; `sonnet` hat sie überall übersetzt. `haiku` schreibt
-alle vierzehn Sprachen; in dreien (en, pl, ro) wechselt eine Abschnittsüberschrift von
-Ebene 2 zu Ebene 1. Es führt Reasoning durch, ohne dass man es daran hindern könnte – 61 %
-seiner Output-Tokens –, was zu mehr als der doppelten Zeit von `sonnet` führt.
+Die Zeilen `--use_claude_code` wurden am 26. September mit demselben
+Artikel gemessen, mit vier parallelen Übersetzungen und dem Aufwand `low`. Mit `sonnet` bleiben die
+englischen Zitate in allen vierzehn Sprachen unverändert, und im Englischen entfernte das
+Modell selbst die französischen Übersetzungszeilen, ohne eine
+Flagge zu erfinden. `opus` schrieb keine Sprache: In jeder stoppten seine Schutzmechanismen
+die Antwort beim letzten Segment wegen einer Kurzmeldung über 279 Moleküle,
+die für eine Bindungsstelle generiert wurden. Allein übermittelt wird diese Kurzmeldung
+unter der Kategorie „Bio“ abgelehnt; `sonnet` übersetzte sie überall. `haiku` schreibt
+alle vierzehn Sprachen; in drei davon (en, pl, ro) wechselt eine Abschnittsüberschrift von
+Ebene 2 zu Ebene 1. Es führt Reasoning aus, ohne dass sich dies verhindern lässt — 61 % seiner
+Ausgabe-Tokens —, daher benötigt es mehr als doppelt so viel Zeit wie `sonnet`.
 
 Die Zeilen `claude-sonnet-5-5`, `claude-haiku-5-5` und `claude-haiku-4-5` wurden
-am 18. Oktober über die Anthropic-API am selben Artikel gemessen, vier
-parallele Übersetzungen pro Modell. Sonnet 5.5 verweigert die Deaktivierung seines
-Reasonings: aipmt übergibt ihm die niedrigste Einstellung, die es akzeptiert, und seine
+am 18. Oktober über die Anthropic-API mit demselben Artikel gemessen, mit vier
+parallelen Übersetzungen pro Modell. Sonnet 5.5 lässt sein
+Reasoning nicht abschalten: aipmt sendet ihm die niedrigste akzeptierte Einstellung, und seine
 Antworten enthalten keines. Es schreibt alle vierzehn Sprachen ohne Abweichung und ohne
-ein Segment erneut zu durchlaufen; im Englischen entfernte es selbst die Zeilen der
-französischen Übersetzung, ohne eine Flagge zu erfinden, und die englischen Zitate sind
-überall intakt. Haiku 5.5 wurde mit adaptivem Reasoning gemessen: Bei deaktiviertem
-Reasoning blieben ganze Absätze auf Französisch stehen, was von der Guardrail abgewiesen wird –
-3 von 14 geschriebene Sprachen. Beide Haiku-Modelle stolpern über dieselbe Kurzmeldung: Haiku 5.5
-ändert die Ebene ihrer Überschrift oder verdoppelt sie auf Japanisch, Koreanisch und
-Chinesisch; Haiku 4.5 stuft sie in sieben Sprachen auf Ebene 1 hoch und belässt sie auf
-Japanisch auf Französisch. Haiku 4.5 kostet 3,67 $ für die beiden Dokumente in allen
-vierzehn Sprachen, Haiku 5.5 0,57 $, Sonnet 5.5 9,21 $.
-
+ein Segment erneut zu bearbeiten; im Englischen entfernte es selbst die französischen
+Übersetzungszeilen, ohne eine Flagge zu erfinden, und die englischen Zitate bleiben
+überall unverändert. Haiku 5.5 wird mit seinem adaptiven Reasoning gemessen: Bei abgeschaltetem
+Reasoning ließ es ganze Absätze auf Französisch stehen, was die Prüfung ablehnt —
+3 von 14 Sprachen geschrieben. Beide Haiku scheitern an derselben Kurzmeldung: Haiku 5.5
+ändert im Japanischen, Koreanischen und Chinesischen die Ebene ihrer Überschrift oder verdoppelt sie,
+Haiku 4.5 setzt sie in sieben Sprachen auf Ebene 1 und lässt sie im
+Japanischen auf Französisch stehen. Haiku 4.5 kostet für die beiden Dokumente in allen
+vierzehn Sprachen 3,67 $, Haiku 5.5 0,57 $, Sonnet 5.5 9,21 $.
 ### README dieses Projekts, Standard-Markdown
 
-Eingefrorene Revision vom 9. September 2026: 785 Zeilen, 285 Inline-Codes, 40
-Block-Abschlüsse, 89 Tabellenzeilen. Vier Übersetzungen parallel.
+Stand vom 9. September 2026: 785 Zeilen, 285 Inline-Codes, 40
+Blockabschlüsse, 89 Tabellenzeilen. Vier Übersetzungen parallel.
 
-| Modell                                          | Geschrieben | Ohne Abweichung | Median/Sprache | Was abweicht                                                             |
-| ----------------------------------------------- | ----------- | --------------- | -------------- | ------------------------------------------------------------------------ |
-| `gemini-3.8-flash-medium` (`--use_antigravity`) | 14/14       | ✅ 14/14        | 1 Min. 43 s    | nichts                                                                   |
-| `opus` (`--use_claude_code`)                    | 14/14       | ✅ 14/14        | 1 Min. 48 s    | nichts                                                                   |
-| `haiku` (`--use_claude_code`)                   | 14/14       | ✅ 14/14        | 4 Min. 02 s    | nichts für den Komparator; interne Links verdoppelt (en)                 |
-| `claude-sonnet-5-5`                             | 14/14       | ✅ 14/14        | 1 Min. 18 s    | nichts                                                                   |
-| `claude-haiku-4-5`                              | 14/14       | ✅ 14/14        | 2 Min. 06 s    | nichts                                                                   |
-| `gemini-3.7-flash`                              | 14/14       | ⚠️ 13/14        | 36 s           | ein fettgedrucktes Wort (ja)                                             |
-| `gemini-3.7-flash-medium` (`--use_antigravity`) | 14/14       | ⚠️ 13/14        | 1 Min. 22 s    | ein fettgedrucktes Wort (ko)                                             |
-| `sonnet` (`--use_claude_code`)                  | 14/14       | ⚠️ 13/14        | 2 Min. 20 s    | eine Tabellenzeile an die vorherige angehängt (ar)                       |
-| `claude-sonnet-5`                               | 14/14       | ⚠️ 12/14        | 2 Min. 56 s    | ein Link (sv), ein fettgedrucktes Wort (zh)                              |
-| `gpt-5.6-sol` (`--use_codex`)                   | 14/14       | ⚠️ 12/14        | 6 Min. 46 s    | ein fettgedrucktes Wort (ar, ja)                                         |
-| `z-ai/glm-5.2` (OpenRouter)                     | 14/14       | ⚠️ 11/14        | 2 Min. 34 s    | ein fettgedrucktes Wort (hi, ja, ko)                                     |
-| `qwen/qwen3.7-flash`                            | 14/14       | ⚠️ 10/14        | 2 Min. 17 s    | 40 Inline-Codes auf Arabisch hinzugefügt; Fettdruck (hi, ja, ko)         |
-| `claude-haiku-5-5`                              | 12/14       | ❌ 12/14        | 1 Min. 14 s    | 2 Sprachen abgelehnt (ar, hi): Inline-Codes bei Rückgabe verloren        |
-| `mistral-large-latest`                          | 14/14       | ❌ 1/14         | 2 Min. 44 s    | ein Abschnitt verloren (ar, hi, ko); Codeblöcke hinzugefügt (ja, ko, ro, zh) |
+| Modell                                          | Geschrieben | Ohne Abweichung | Median/Sprache | Unterschiede                                                           |
+| ----------------------------------------------- | ------- | ---------- | -------------- | ------------------------------------------------------------------------ |
+| `gemini-3.8-flash-medium` (`--use_antigravity`) | 14/14   | ✅ 14/14   | 1 min 43 s     | keine                                                                     |
+| `opus` (`--use_claude_code`)                    | 14/14   | ✅ 14/14   | 1 min 48 s     | keine                                                                     |
+| `haiku` (`--use_claude_code`)                   | 14/14   | ✅ 14/14   | 4 min 02 s     | keine laut Vergleichstool; interne Links verdoppelt (en)                   |
+| `claude-sonnet-5-5`                             | 14/14   | ✅ 14/14   | 1 min 18 s     | keine                                                                     |
+| `claude-haiku-4-5`                              | 14/14   | ✅ 14/14   | 2 min 06 s     | keine                                                                     |
+| `gemini-3.7-flash`                              | 14/14   | ⚠️ 13/14   | 36 s           | ein fett gedrucktes Wort (ja)                                                      |
+| `gemini-3.7-flash-medium` (`--use_antigravity`) | 14/14   | ⚠️ 13/14   | 1 min 22 s     | ein fett gedrucktes Wort (ko)                                                      |
+| `sonnet` (`--use_claude_code`)                  | 14/14   | ⚠️ 13/14   | 2 min 20 s     | eine Tabellenzeile mit der vorherigen zusammengezogen (ar)                         |
+| `claude-sonnet-5`                               | 14/14   | ⚠️ 12/14   | 2 min 56 s     | ein Link (sv), ein fett gedrucktes Wort (zh)                                        |
+| `gpt-5.6-sol` (`--use_codex`)                   | 14/14   | ⚠️ 12/14   | 6 min 46 s     | ein fett gedrucktes Wort (ar, ja)                                                  |
+| `z-ai/glm-5.2` (OpenRouter)                     | 14/14   | ⚠️ 11/14   | 2 min 34 s     | ein fett gedrucktes Wort (hi, ja, ko)                                              |
+| `qwen/qwen3.7-flash`                            | 14/14   | ⚠️ 10/14   | 2 min 17 s     | 40 Inline-Codes im Arabischen hinzugefügt; Fettdruck (hi, ja, ko)                   |
+| `claude-haiku-5-5`                              | 12/14   | ❌ 12/14   | 1 min 14 s     | 2 Sprachen abgelehnt (ar, hi): Inline-Codes in der Ausgabe verloren        |
+| `mistral-large-latest`                          | 14/14   | ❌ 1/14    | 2 min 44 s     | ein Abschnitt verloren (ar, hi, ko); Codeblöcke hinzugefügt (ja, ko, ro, zh) |
 
-Zwei unterbrochene Kampagnen wurden nicht gewertet: Grok, CLI-Sitzung abgelaufen
-nach zwölf Sprachen (elf ohne Abweichung), und `qwen3.8-flash`, HTTP 429 seines
-Hosters nach zwei. `opencode/mimo-v2.5-free` und `ollama/gpt-oss-20b-32k`
-wurden auf dieser Revision nicht erneut gemessen; auf derjenigen vom 4. und 5. September,
-die um 277 Zeilen kürzer war, schrieben sie jeweils 9 von 14 Übersetzungen, davon 7
-und 1 ohne Abweichung.
+Zwei abgebrochene Durchläufe sind nicht aufgeführt: Grok, dessen CLI-Sitzung
+nach zwölf Sprachen ablief (elf ohne Abweichung), und `qwen3.8-flash`, dessen
+Hosting-Anbieter nach zwei Sprachen HTTP 429 zurückgab. `opencode/mimo-v2.5-free` und `ollama/gpt-oss-20b-32k`
+wurden mit diesem Stand nicht erneut gemessen; beim um 277 Zeilen kürzeren Stand vom 4. und 5. September
+schrieben sie jeweils 9 von 14 Übersetzungen, davon 7
+beziehungsweise 1 ohne Abweichung.
 
-Die Zeilen `--use_antigravity` und `--use_claude_code` wurden nicht auf
-der eingefrorenen Revision gemessen, sondern am 26. September auf der mit 1.14.0 veröffentlichten — und
+Die Zeilen `--use_antigravity` und `--use_claude_code` wurden nicht mit dem
+festgehaltenen Stand gemessen, sondern am 26. September mit dem zusammen mit 1.14.0 veröffentlichten Stand — und
 die Zeilen `claude-sonnet-5-5`, `claude-haiku-5-5` und `claude-haiku-4-5` am 18.
-Oktober auf derselben: 600 Zeilen, 257 Inline-Codes, 30 Block-Abschlüsse, 85
-Tabellenzeilen. Da sie
-um 185 Zeilen kürzer ist, lässt sie sich nicht direkt mit den anderen Zeilen vergleichen;
-diese Zeilen untereinander lassen sich jedoch vergleichen. Bei den internen Links, die der
-Komparator nicht prüft, behielt `gemini-3.8-flash-medium` sie in
-allen vierzehn Sprachen intakt, `gemini-3.7-flash-medium` zerstörte sie auf Italienisch;
-`sonnet` und `opus` behielten sie überall intakt, `haiku` verdoppelte sie auf
-Englisch; `claude-sonnet-5-5` und `claude-haiku-4-5` behielten sie in
-allen vierzehn Sprachen intakt, `claude-haiku-5-5` in den zwölf, die es schrieb.
+Oktober mit demselben Stand: 600 Zeilen, 257 Inline-Codes, 30 Blockabschlüsse, 85
+Tabellenzeilen. Da er um
+185 Zeilen kürzer ist, lässt er sich nicht unmittelbar mit den anderen Zeilen vergleichen;
+diese Zeilen sind jedoch untereinander vergleichbar. Die internen Links, die das
+Vergleichstool nicht prüft, ließ `gemini-3.8-flash-medium` in
+allen vierzehn Sprachen intakt, `gemini-3.7-flash-medium` beschädigte sie im Italienischen;
+`sonnet` und `opus` ließen sie überall intakt, `haiku` verdoppelte sie im
+Englischen; `claude-sonnet-5-5` und `claude-haiku-4-5` ließen sie in
+allen vierzehn Sprachen intakt, `claude-haiku-5-5` in den zwölf von ihm geschriebenen Sprachen.
 
-### Vier READMEs bekannter Projekte
+### Vier README-Dateien bekannter Projekte
 
-FastAPI, Ollama, tldr-pages und Vue.js, unverändert von GitHub übernommen —
-einfachere Dokumente als die beiden vorherigen. Die Kampagne zielte auf die Modelle
-mit Schwierigkeiten ab; Gemini dient hierbei als Vergleichsmaßstab.
+FastAPI, Ollama, tldr-pages und Vue.js, unverändert von GitHub übernommen — einfachere
+Dokumente als die beiden vorherigen. Der Durchlauf richtete sich an die Modelle,
+die Schwierigkeiten hatten; Gemini dient dabei als Vergleichspunkt.
 
-| Modell                    | Umfang                     | Geschrieben | Ohne Abweichung |
-| ------------------------- | -------------------------- | ----------- | --------------- |
-| `gemini-3.7-flash`        | 4 Projekte × 14 Sprachen   | 56/56       | ✅ **55/56**    |
-| `opencode/mimo-v2.5-free` | 4 Projekte × 14 Sprachen   | 55/56       | ❌ 47/56        |
-| `grok-4.6` (Abonnement)   | 4 Projekte × ar, hi, ja, zh | 16/16       | ❌ 14/16        |
-| `ollama/gpt-oss-20b-32k`  | 4 Projekte × ar, hi, ja, zh | 15/16       | ❌ 9/16         |
+| Modell                    | Umfang                  | Geschrieben | Ohne Abweichung   |
+| ------------------------- | -------------------------- | ------- | ------------ |
+| `gemini-3.7-flash`        | 4 Projekte × 14 Sprachen     | 56/56   | ✅ **55/56** |
+| `opencode/mimo-v2.5-free` | 4 Projekte × 14 Sprachen     | 55/56   | ❌ 47/56     |
+| `grok-4.6` (Abonnement)   | 4 Projekte × ar, hi, ja, zh | 16/16   | ❌ 14/16     |
+| `ollama/gpt-oss-20b-32k`  | 4 Projekte × ar, hi, ja, zh | 15/16   | ❌ 9/16      |
 
 ### Was diese Messungen nicht sind
 
-- **Kein erschöpfendes Ranking**: OpenRouter allein bietet über vierhundert
-  Modelle an, rund fünfzehn wurden gemessen.
-- **Richtwerte für die Dauer**: je nach Kampagne drei bis sechs Übersetzungen
+- **Keine vollständige Rangliste**: Allein OpenRouter bietet mehr als vierhundert
+  Modelle an, etwa fünfzehn wurden gemessen.
+- **Ungefähre Zeitangaben**: Je nach Durchlauf liefen drei bis sechs Übersetzungen
   parallel, und der Durchsatz eines Anbieters schwankt im Tagesverlauf.
 - **Zeitgebundene Beobachtungen**: Modelle ändern sich unter demselben Namen, und Ihre
-  Dokumente sind nicht die unseren.
+  Dokumente unterscheiden sich von unseren.
 
-Um die Messung auf Ihren Dokumenten anhand einer eingefrorenen Kopie der Datei zu wiederholen:
+Um die Messung mit Ihren Dokumenten zu wiederholen, verwenden Sie eine unveränderte Kopie der Datei:
 
 ```bash
 aipmt --file reference.md --target_dir out/ --source_lang fr --target_lang ja --use_gemini --force
@@ -811,10 +819,10 @@ pip install -r requirements.txt   # les dépendances, lock entièrement épingl�
 pip install -e .                  # le paquet lui-même, en mode éditable
 ```
 
-Beide Zeilen sind erforderlich: Ohne `pip install -e .` antwortet
-`python -m aipmt` mit `No module named aipmt`.
+Beide Zeilen sind erforderlich: Ohne `pip install -e .` antwortet `python -m aipmt`
+mit `No module named aipmt`.
 
-Qualitätswerkzeuge, optional, aber empfohlen:
+Werkzeuge zur Qualitätssicherung, optional, aber empfohlen:
 
 ```bash
 pipx install pre-commit               # hors venv — absent des requirements
@@ -823,20 +831,20 @@ pre-commit install                    # hooks rapides à chaque commit
 pre-commit install --hook-type pre-push  # mypy, SAST, pip-audit, tests avant chaque push
 ```
 
-Die 28 Übersetzungen des Repositorys (README und CHANGELOG, vierzehn Sprachen) lassen
-sich mit `./regen_translations.sh --force` neu generieren — Codex und `gpt-6.1-sol` standardmäßig
-über das ChatGPT-Abonnement, vier parallel. `REGEN_PROVIDER` und
-`REGEN_MODEL` ändern den Pfad: `antigravity` bleibt bei einem Abonnement, dem
-von Google, und läuft ohne Ausnahmeregelung durch; eine kostenpflichtige API (`openai`, `gemini`,
+Die 28 Übersetzungen des Repositorys (README und CHANGELOG, vierzehn Sprachen) werden
+mit `./regen_translations.sh --force` neu generiert — standardmäßig mit Codex und `gpt-6.1-sol` über
+das ChatGPT-Abonnement, vier parallel. `REGEN_PROVIDER` und
+`REGEN_MODEL` ändern den Ausführungsweg: `antigravity` nutzt weiterhin ein Abonnement, nämlich
+das von Google, und wird ohne Ausnahmegenehmigung zugelassen; eine kostenpflichtige API (`openai`, `gemini`,
 `grok`, `openrouter`) wird ohne `REGEN_ALLOW_PAID_API=1` abgelehnt;
-`REGEN_JOB_TIMEOUT` deckelt jeden Job (600 s, 1.800 s bei Codex und
-Antigravity). Einzelheiten zu den Werkzeugen finden sich in `CLAUDE.md`.
+`REGEN_JOB_TIMEOUT` begrenzt die Laufzeit jedes Jobs (600 s, 1.800 s bei Codex und
+Antigravity). Einzelheiten zu den Werkzeugen stehen in `CLAUDE.md`.
 
 ## Projekte, die dieses Skript verwenden
 
 - **[jls42.org](https://jls42.org)** — persönlicher Blog, der in 15 Sprachen veröffentlicht wird. Seine
-  [tägliche KI-Presseschau](https://jls42.org/fr/news) wird jeden Tag
-  mit diesem Tool übersetzt und dient als Referenzdokument für die obigen Messungen.
+  [tägliche KI-Nachrichtenübersicht](https://jls42.org/fr/news) wird jeden Tag
+  mit diesem Werkzeug übersetzt und dient als Referenzdokument für die obigen Messungen.
 
 ## Autor
 
@@ -849,27 +857,27 @@ GNU GENERAL PUBLIC LICENSE Version 3. Siehe [LICENSE](https://github.com/jls42/a
 
 ## Haftungsausschluss
 
-Dieses Programm wird **ohne jede Gewährleistung** gemäß den Bedingungen der
-Abschnitte 15 und 16 der GPL v3 vertrieben: bereitgestellt „wie besehen“, ohne Garantie auf
-Marktgängigkeit oder Eignung für einen bestimmten Zweck, und sein Autor kann nicht für
-Schäden haftbar gemacht werden, die aus seiner Verwendung resultieren. Der Wortlaut der
+Dieses Programm wird **ohne jegliche Gewährleistung** gemäß den
+Abschnitten 15 und 16 der GPL v3 verbreitet: Es wird „wie besehen“ bereitgestellt, ohne Gewährleistung der
+Marktgängigkeit oder der Eignung für einen bestimmten Zweck, und sein Autor kann
+nicht für Schäden haftbar gemacht werden, die aus seiner Nutzung entstehen. Der Text der
 Lizenz hat Vorrang vor dieser Zusammenfassung.
 
-- **Vor der Veröffentlichung Korrektur lesen.** Die Schutzmechanismen decken Codeblöcke,
-  Inline-Code, URLs, Anker und Zitate des Modus `--news` ab — weder
-  Überschriften noch Tabellen, Front Matter oder den Sinn Ihrer Sätze.
-- **Ihre Dokumente werden an den ausgewählten Anbieter übertragen**, gemäß dessen
-  Nutzungsbedingungen und Datenschutzrichtlinien. Einige kostenlose Modelle können
-  Ihre Interaktionen für das Training wiederverwenden, und die Bedingungen von Antigravity
-  erlauben es Google, diese wiederzuverwenden und von Menschen überprüfen zu lassen,
-  einschließlich kostenpflichtiger Abonnements; ein lokales Modell ist die einzige Möglichkeit,
-  bei der keinerlei Daten Ihr System verlassen.
-- **API-Aufrufe werden Ihnen in Rechnung gestellt.** Dieses Programm deckelt die
-  Ausgaben nicht: Ein langes Dokument, ein Neustart nach einem Fehler oder ein Modell, das
-  viel nachdenkt (Reasoning), verursachen höhere Kosten.
+- **Lesen Sie vor der Veröffentlichung Korrektur.** Die Schutzmechanismen decken Codeblöcke,
+  Inline-Code, URLs, Anker und Zitate im Modus `--news` ab — weder
+  Überschriften noch Tabellen, Front Matter oder die Bedeutung Ihrer Sätze.
+- **Ihre Dokumente werden an den gewählten Anbieter gesendet**, gemäß dessen
+  Nutzungsbedingungen und Datenrichtlinie. Einige kostenlose Modelle können
+  Ihre Unterhaltungen für das Training wiederverwenden, und die Bedingungen von Antigravity
+  erlauben Google, sie wiederzuverwenden und von Menschen prüfen zu lassen,
+  auch bei einem kostenpflichtigen Abonnement; ein lokales Modell ist die einzige Möglichkeit, bei der
+  keine Daten Ihren Rechner verlassen.
+- **API-Aufrufe werden Ihnen in Rechnung gestellt.** Dieses Programm begrenzt die
+  Ausgaben nicht: Ein langes Dokument, ein erneuter Versuch nach einem Fehler oder ein Modell mit hohem Reasoning-Aufwand
+  verursachen höhere Kosten.
 - **Die veröffentlichten Messungen sind zeitgebundene Beobachtungen**, keine Garantien.
 
 Die genannten Produkt- und Firmennamen gehören ihren jeweiligen
 Inhabern. Dieses Projekt ist mit keinem von ihnen verbunden.
 
-**Artikel übersetzt aus dem Französischen ins Deutsche mit gemini-3.8-flash-medium.**
+**Mit gpt-6.1-sol aus dem Französischen ins Deutsche übersetzter Artikel.**

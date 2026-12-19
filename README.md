@@ -42,6 +42,9 @@ modèle préserve réellement.
   URL, ancres et citations sont remplacés par des jetons avant l'appel et
   vérifiés au retour. S'il en manque un, le fichier n'est pas écrit.
 - **Documents longs** : segmentation selon la fenêtre du modèle.
+- **Nombres au format de la langue** : `120 000` et `1,5` deviennent `120,000`
+  et `1.5` en anglais, `1,20,000` et `1.5` en hindi, tableaux compris. C'est
+  une consigne donnée au modèle, qu'aucune garde ne vérifie au retour.
 - **Mode `--news`** : citations anglaises protégées et drapeaux gérés par
   langue, pour les articles de veille.
 - **Mode `--eco`** : modèles rapides et moins chers.
@@ -178,6 +181,11 @@ Ce qu'il faut en retenir :
   sans broncher — c'est le cas de Mistral. Ces éléments ne sont pas
   remplaçables par un jeton, et les gardes actuelles ne les contrôlent pas ;
   `scripts/compare_structure.py` détecte une section perdue, mais après coup.
+- **Le modèle de la première ligne n'est plus servi par l'abonnement Google.**
+  Antigravity a retiré Gemini 3.8 Flash le 19 décembre, et
+  `--use_antigravity` passe à Gemini Helium, mesuré sur ce README en japonais
+  et en hindi seulement : sept traductions sur sept sans écart. La ligne reste
+  une mesure datée, pas le défaut actuel.
 - **Grok n'a pas de note sur ce README** : sa session CLI a expiré après douze
   langues, dont onze sans écart. Une campagne interrompue ne se note pas.
 - **La densité du document compte plus que la langue.** Grok tient sur des
@@ -253,7 +261,7 @@ aipmt --use_grok    --source_dir content/fr --target_dir content/pt --target_lan
 | Codex       | `gpt-6.1-sol` (aussi `gpt-5.6-sol`, `terra` et `luna` par `--model`) | `gpt-5.6-luna`            |
 | Grok API    | `grok-4.7`                                                           | `grok-4.3`                |
 | Grok CLI    | `grok-4.7`                                                           | idem — `--eco` sans effet |
-| Antigravity | `gemini-3.8-flash-medium`                                            | `gemini-3.8-flash-low`    |
+| Antigravity | `gemini-helium-medium`                                               | `gemini-helium-low`       |
 | Claude Code | `sonnet`, effort `low`                                               | idem — `--eco` sans effet |
 | OpenCode    | `--model provider/modèle` obligatoire                                | idem — `--eco` sans effet |
 | OpenRouter  | `--model fournisseur/modèle` obligatoire                             | idem — `--eco` sans effet |
@@ -372,29 +380,27 @@ agy -p /usage --output-format json   # quota restant, sans en consommer
   refus vient avant tout lancement, avec sa cause, au lieu d'une minute
   d'attente d'un code de connexion.
 - **Modèles** : ceux d'`agy models`. Les Gemini portent l'effort dans leur nom
-  (`gemini-3.8-flash-medium`…) : un nom sans suffixe est refusé avant l'appel,
-  et `--reasoning_effort` est sans effet. Par défaut `gemini-3.8-flash-medium`,
-  et `gemini-3.8-flash-low` en `--eco`, depuis qu'agy ne sert plus Gemini 3.7
-  Flash ; la campagne qui a fixé le défaut est
-  décrite dans [Mesures détaillées](#mesures-détaillées). Gemini 4 Hydrogen
-  (`gemini-4-hydrogen-low`…) partage le quota de 3.8 Flash et en consomme
-  davantage : 0,95 point de la fenêtre de 5 heures pour ce README à l'effort
-  moyen, contre 0,32. Claude et GPT-OSS
-  ont leur propre quota, bien plus petit : environ 1 % de la fenêtre de
-  5 heures par appel mesuré, contre 0,05 % en Flash. Gemini 4 Argon a le
-  sien, hebdomadaire : ce README en prend 1,35 %.
+  (`gemini-helium-medium`…) : un nom sans suffixe est refusé avant l'appel,
+  et `--reasoning_effort` est sans effet. Par défaut `gemini-helium-medium`,
+  et `gemini-helium-low` en `--eco`, depuis qu'agy ne sert plus Gemini 3.8
+  Flash. Mesuré le 19 décembre sur ce README, en japonais et en hindi : sept
+  traductions sur sept sans écart pour le défaut, six sur sept en `--eco`, un
+  mot en gras de différence. Gemini 4 Hydrogen (`gemini-4-hydrogen-medium`…)
+  partage ce quota et en consomme davantage : 1,33 point de la fenêtre de
+  5 heures à l'effort moyen, contre 0,68. Gemini 4 Neon et Carbon, plus chers,
+  passent par `--model`, sans mesure ici. Claude a son propre quota, bien plus
+  petit : environ 1 % de la fenêtre de 5 heures par appel mesuré.
 - **Quota** : par groupe, une fenêtre de 5 heures et une hebdomadaire, au
-  prorata du coût en tokens. Mesuré sur le compte de l'auteur : environ
-  16 points de la fenêtre de 5 heures par million de caractères source en
-  `gemini-3.8-flash-medium`, 14 en `gemini-3.7-flash-medium` et 7 à 8 à
-  l'effort bas — un README de 40 000 caractères coûte donc un peu plus d'un
-  demi-point. La limite hebdomadaire, elle, dépend du palier. La relance suit
-  ce qu'agy déclare réessayable ; à défaut, une fenêtre épuisée n'est jamais
-  relancée : elle fait échouer chaque fichier jusqu'à la réinitialisation
-  qu'affiche `/usage`.
+  prorata du coût en tokens. Mesuré sur le compte de l'auteur, pour ce README
+  de 62 000 caractères : 0,68 point de la fenêtre de 5 heures en
+  `gemini-helium-medium`, 0,50 en `gemini-helium-low`. La limite hebdomadaire,
+  elle, dépend du palier. La relance suit ce qu'agy déclare réessayable ; à
+  défaut, une fenêtre épuisée n'est jamais relancée : elle fait échouer chaque
+  fichier jusqu'à la réinitialisation qu'affiche `/usage`.
 - **Plus lent que l'API** : sur l'article dense des mesures, 3 min 59 s par
-  langue en médiane en `gemini-3.8-flash-medium` et 3 min 14 s en
-  `gemini-3.7-flash-medium`, contre 1 min 18 s pour Gemini 3.7 Flash par l'API.
+  langue en médiane en `gemini-3.8-flash-medium`, le défaut jusqu'à la 1.19.1,
+  et 3 min 14 s en `gemini-3.7-flash-medium`, contre 1 min 18 s pour Gemini 3.7
+  Flash par l'API.
 - **Interruption** : Ctrl-C, ou un terminal fermé, arrêtent agy avec la
   commande au lieu de le laisser finir son tour sur votre quota ; il en va de
   même pour Codex, Grok CLI et OpenCode. Sous `nohup`, la traduction continue.
