@@ -56,6 +56,7 @@ from unittest.mock import MagicMock, patch
 # l'arbre source, et une erreur d'empaquetage devient visible.
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
 
+from aipmt import segmentation
 from aipmt.providers import antigravity, base, registry
 
 _RACINE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -115,26 +116,31 @@ _TMPDIR_REEL = tempfile.gettempdir()
 # Hors CI : les runners posent CI=true, qui fait refuser toute initialisation.
 _HORS_CI = {"CI": "", "GITHUB_ACTIONS": ""}
 
-# Catalogue d'`agy models` relevé sur agy 1.5.9 le 2026-11-15 : l'effort de
-# raisonnement fait partie de l'identifiant. À tenir à jour avec le catalogue.
+# Catalogue d'`agy models` relevé sur agy 1.6.1 le 2026-12-19, sans ses deux
+# « Orchestrator » : l'effort de raisonnement fait partie de l'identifiant. À
+# tenir à jour avec le catalogue.
 _CATALOGUE_AGY = (
-    "gemini-4-argon-medium",
-    "gemini-4-argon-high",
-    "gemini-4-argon-low",
+    "gemini-4-neon-high",
+    "gemini-4-neon-xhigh",
+    "gemini-4-neon-medium",
+    "gemini-4-neon-low",
+    "gemini-4-carbon-medium",
+    "gemini-4-carbon-high",
+    "gemini-4-carbon-low",
+    "gemini-helium-high",
+    "gemini-helium-xhigh",
+    "gemini-helium-medium",
+    "gemini-helium-low",
     "gemini-4-hydrogen-high",
     "gemini-4-hydrogen-xhigh",
     "gemini-4-hydrogen-medium",
     "gemini-4-hydrogen-low",
-    "gemini-3.8-flash-high",
-    "gemini-3.8-flash-medium",
-    "gemini-3.8-flash-low",
     "claude-opus-5-5-low",
     "claude-opus-5-5-medium",
     "claude-opus-5-5-high",
     "claude-sonnet-5-5-low",
     "claude-sonnet-5-5-medium",
     "claude-sonnet-5-5-high",
-    "gpt-oss-120b-medium",
 )
 
 # Ce qui passe : écrit en dur, et non relu dans le module — élargir la liste
@@ -227,7 +233,7 @@ _ENV_ATTENDU = {**_ENV_TRANSMIS, "AGY_CLI_DISABLE_AUTO_UPDATE": "true"}
 
 def _args(**overrides):
     defaults = {
-        "model": "gemini-3.8-flash-low",
+        "model": "gemini-helium-low",
         "source_lang": "fr",
         "target_lang": "en",
         "news": False,
@@ -571,7 +577,7 @@ class TestAntigravityInvocation(_AgyTestCase):
         ignorer stdin (mesuré), `--print-timeout` rendrait une sortie partielle
         en SUCCESS (mesuré)."""
         fake = _FakePopen()
-        self._traduire(fake, args=_args(model="gemini-3.8-flash-low"))
+        self._traduire(fake, args=_args(model="gemini-helium-low"))
         journal = fake.argv[fake.argv.index("--log-file") + 1]
         attendu = [
             _BINAIRE,
@@ -583,7 +589,7 @@ class TestAntigravityInvocation(_AgyTestCase):
             "--log-file",
             journal,
             "--model",
-            "gemini-3.8-flash-low",
+            "gemini-helium-low",
         ]
         self.assertEqual(fake.argv, attendu)
         self.assertEqual(os.path.dirname(journal), fake.photo.base)
@@ -1693,12 +1699,11 @@ class TestAntigravityInit(unittest.TestCase):
         self.assertEqual(eco.model, antigravity.ECO_MODEL_ANTIGRAVITY)
 
     def test_defaults_are_the_campaign_choices(self):
-        """Le défaut date des mesures du 2026-09-26. L'éco est 3.8 Flash low
-        depuis le 2026-11-15 : agy a retiré 3.7 Flash de son catalogue, et
-        l'éco d'alors faisait échouer `--eco`. Les changer est une décision,
-        pas un détail."""
-        self.assertEqual(antigravity.DEFAULT_MODEL_ANTIGRAVITY, "gemini-3.8-flash-medium")
-        self.assertEqual(antigravity.ECO_MODEL_ANTIGRAVITY, "gemini-3.8-flash-low")
+        """Les deux datent des mesures du 2026-12-19 : agy a retiré 3.8 Flash
+        de son catalogue, et les défauts d'alors faisaient échouer toute
+        traduction. Les changer est une décision, pas un détail."""
+        self.assertEqual(antigravity.DEFAULT_MODEL_ANTIGRAVITY, "gemini-helium-medium")
+        self.assertEqual(antigravity.ECO_MODEL_ANTIGRAVITY, "gemini-helium-low")
 
     def test_defaults_are_catalogue_identifiers_on_the_gemini_quota(self):
         """Des identifiants d'`agy models`, effort compris, hors du petit quota
@@ -1781,12 +1786,12 @@ class TestAntigravityInit(unittest.TestCase):
         """Une valeur commençant par « - » serait relue comme un drapeau par
         le parseur d'argv d'agy."""
         for modele in (
-            "-gemini-3.8-flash-low",
+            "-gemini-helium-low",
             "--help",
-            "google/gemini-3.8-flash-low",
+            "google/gemini-helium-low",
             "gemini 3.7 flash",
             "../agy",
-            "gemini-3.8-flash-low;ls",
+            "gemini-helium-low;ls",
         ):
             with self.subTest(modele=modele):
                 message = self._refus(_args(model=modele))
@@ -1794,10 +1799,10 @@ class TestAntigravityInit(unittest.TestCase):
                 self.assertIn("agy models", message)
 
     def test_base_name_without_effort_suggests_catalogue_identifiers(self):
-        """agy refuse un nom de base : l'effort fait partie de l'identifiant.
-        Les deux suggestions existent au catalogue, pour chacune de ses trois
-        familles Gemini."""
-        for modele in ("gemini-3.8-flash", "gemini-4-hydrogen", "gemini-4-argon"):
+        """Un nom de base laisserait le serveur choisir l'effort. Les deux
+        suggestions existent au catalogue, pour chacune de ses quatre familles
+        Gemini."""
+        for modele in ("gemini-helium", "gemini-4-neon", "gemini-4-carbon", "gemini-4-hydrogen"):
             with self.subTest(modele=modele):
                 message = self._refus(_args(model=modele))
                 self.assertIn("incomplet", message)
@@ -1817,32 +1822,28 @@ class TestAntigravityInit(unittest.TestCase):
         _, avertissements = self._init(_args(reasoning_effort=None))
         self.assertNotIn("--reasoning_effort", avertissements)
         # Un Namespace construit à la main, sans l'attribut, ne casse rien.
-        _, avertissements = self._init(Namespace(model="gemini-3.8-flash-low", eco=False))
+        _, avertissements = self._init(Namespace(model="gemini-helium-low", eco=False))
         self.assertEqual(avertissements, "")
 
-    def test_claude_and_gpt_models_warn_about_their_smaller_quota(self):
+    def test_claude_models_warn_about_their_smaller_quota(self):
         """Mesuré : environ 1 % de la fenêtre de 5 heures par appel, contre
         0,05 % en Flash."""
-        for modele in ("claude-sonnet-5-5-low", "claude-opus-5-5-high", "gpt-oss-120b-medium"):
+        for modele in ("claude-sonnet-5-5-low", "claude-opus-5-5-high"):
             with self.subTest(modele=modele):
                 _, avertissements = self._init(_args(model=modele))
                 self.assertIn("Claude and GPT models", avertissements)
                 self.assertIn(modele, avertissements)
-        _, avertissements = self._init(_args(model="gemini-3.8-flash-low"))
-        self.assertNotIn("Claude and GPT models", avertissements)
-
-    def test_gemini_4_argon_warns_about_its_own_weekly_quota(self):
-        """Mesuré le 2026-11-15 : Argon ne puise pas dans le quota des Gemini,
-        mais dans un quota hebdomadaire à lui, dont un README prend 1,35 %."""
-        for modele in ("gemini-4-argon-low", "gemini-4-argon-medium", "gemini-4-argon-high"):
-            with self.subTest(modele=modele):
-                _, avertissements = self._init(_args(model=modele))
-                self.assertIn("propre à Gemini 4 Argon", avertissements)
-                self.assertIn(modele, avertissements)
-        for modele in ("gemini-4-hydrogen-low", "gemini-3.8-flash-medium"):
+        for modele in ("gemini-helium-low", "gemini-4-neon-medium", "gemini-4-carbon-high"):
             with self.subTest(modele=modele):
                 _, avertissements = self._init(_args(model=modele))
                 self.assertEqual(avertissements, "")
+
+    def test_every_catalogue_identifier_has_a_token_limit(self):
+        """Un identifiant du catalogue absent de `MODEL_TOKEN_LIMITS` ferait
+        afficher « Modèle non listé » à chaque traduction."""
+        for modele in _CATALOGUE_AGY:
+            with self.subTest(modele=modele):
+                self.assertIn(modele, segmentation.MODEL_TOKEN_LIMITS)
 
     def test_missing_binary_stops_before_any_subprocess(self):
         run = MagicMock(name="run", side_effect=_NE_DOIT_PAS_SERVIR)

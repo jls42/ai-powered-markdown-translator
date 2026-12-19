@@ -29,7 +29,7 @@ This uses faster/cheaper models (gpt-6-luna) which are sufficient for documentat
 | Codex       | `gpt-6.1-sol`                         | `gpt-5.6-luna`          |
 | Grok API    | `grok-4.7`                            | `grok-4.3`              |
 | Grok CLI    | `grok-4.7`                            | `grok-4.7` (sans effet) |
-| Antigravity | `gemini-3.8-flash-medium`             | `gemini-3.8-flash-low`  |
+| Antigravity | `gemini-helium-medium`                | `gemini-helium-low`     |
 | Claude Code | `sonnet` (effort `low`)               | `sonnet` (sans effet)   |
 | OpenCode    | `--model provider/modèle` obligatoire | idem                    |
 
@@ -60,6 +60,11 @@ Réaudit Gemini du 2026-11-15 par la page des dépréciations
 routé vers 3.8 Flash, GA depuis le 2026-09-02, qui devient le défaut de
 `--use_gemini` ; Gemini 4 sort (Hydrogen au niveau gratuit), sans dépréciation
 de 3.8 Flash annoncée.
+
+Le 2026-12-19, agy 1.6.1 ne sert plus Gemini 3.8 Flash : les deux défauts
+d'Antigravity passent à Gemini Helium, sorti la veille (mesures dans
+`docs/providers/antigravity.md`). Les défauts de `--use_gemini`, par l'API, n'ont
+pas été remesurés ce jour-là : `gemini-4-hydrogen` n'a pas de date d'arrêt annoncée.
 
 ### Tour complet du 2026-11-15 (1.19.0)
 

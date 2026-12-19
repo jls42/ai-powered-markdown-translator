@@ -13,7 +13,7 @@ qu'un opt-in.
 n'est pas disponible, l'abonnement Google.** Quota de la fenêtre épuisé,
 session expirée : la campagne passe par
 `REGEN_PROVIDER=antigravity ./regen_translations.sh --force`
-(`gemini-3.8-flash-medium`, cf. `docs/providers/antigravity.md`), sans attendre le
+(`gemini-helium-medium`, cf. `docs/providers/antigravity.md`), sans attendre le
 retour de Codex ni demander. Ce jour-là, le quota Codex était épuisé jusqu'au
 lendemain, et les 28 traductions de la 1.15.0 sont passées par Antigravity.
 Le repli reste un abonnement : jamais d'API facturée, dans un cas comme dans
