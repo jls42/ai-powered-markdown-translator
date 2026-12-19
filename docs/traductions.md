@@ -105,10 +105,11 @@ Ce que ça implique, et ce qui l'encode :
   CHANGELOG coréen, le même soir, lui échappaient. `compare_structure.py` voit
   les deux (« fences 1≠0; code 1159≠1043 », « gras 312≠314 »). L'italien a
   été relancé sur Codex, le coréen sur Antigravity.
-  Le chinois et le coréen, qui n'ont pas de capitales, rendent en gras les mots
-  que la source met en capitales (`FORME`, `PAQUET`) : un écart « gras » en plus
-  y est normal, mais à vérifier ligne par ligne, car le total compense. Le
-  2026-12-20, six ajouts du CHANGELOG coréen masquaient un gras perdu.
+  Le 2026-12-20, `gemini-helium-medium` a mis en gras, dans les CHANGELOG
+  chinois et coréen, huit mots que la source écrit en capitales (`FORME`,
+  `PAQUET`), et perdu un gras en coréen. Une relance du coréen en ajoutait
+  onze : les neuf écarts ont été corrigés à la main. Comparer ligne par ligne :
+  dans le total, les ajouts masquaient la perte.
 - `REGEN_PROVIDER=openai|gemini|grok|openrouter` est **refusé** (exit 1, message
   qui cite cette règle) tant que `REGEN_ALLOW_PAID_API=1` n'est pas posé en plus.
   OpenRouter exige en outre un `REGEN_MODEL` : c'est un routeur, il n'a pas de
