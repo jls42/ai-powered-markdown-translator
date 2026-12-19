@@ -18,7 +18,23 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..",
 
 from aipmt import prompts
 
-TARGET_LANGS = "ar de en es fr hi it ja ko nl pl pt ro sv zh".split()
+TARGET_LANGS = (
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "it",
+    "ja",
+    "ko",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sv",
+    "zh",
+)
 
 
 def _instructions(target_lang="zh", news=False, is_translation_note=False):
