@@ -296,19 +296,55 @@ l'agent était bien chargé (547 tokens d'entrée, un seul tour).
   par `!commande`, `@fichier` ou `/commande` n'est ni exécuté, ni résolu, ni
   développé. Sans lui, un segment « /help » s'exécutait à la place d'être
   traduit.
-- **Modèles** : les identifiants d'`agy models`, effort compris. Catalogue
-  relevé le 2026-11-15 sur agy 1.5.9 : `gemini-4-hydrogen-{xhigh,high,medium,low}`,
+- **Modèles** : les identifiants d'`agy models`, effort compris. **Catalogue
+  relevé le 2026-12-19 sur agy 1.6.1** : `gemini-helium-{xhigh,high,medium,low}`,
+  `gemini-4-neon-{xhigh,high,medium,low}`, `gemini-4-carbon-{high,medium,low}`,
+  `gemini-4-hydrogen-{xhigh,high,medium,low}`, `claude-opus-5-5-{high,medium,low}`,
+  `claude-sonnet-5-5-{high,medium,low}` ; tous figurent dans
+  `MODEL_TOKEN_LIMITS`. Deux « Orchestrator » (`gemini-pro-orchestrator`,
+  `gemini-pro-orchestrator-neon`) y sont aussi, laissés de côté : ils pilotent
+  des agents. Gemini 3.8 Flash, Gemini 4 Argon et GPT-OSS en sont sortis. **Les
+  deux défauts d'alors, `gemini-3.8-flash-medium` et `gemini-3.8-flash-low`,
+  sont donc refusés** (« is not recognized as a known model ») : en 1.19.1,
+  `--use_antigravity` échoue avant le premier segment, avec ou sans `--eco`.
+  Défauts actuels : `DEFAULT_MODEL_ANTIGRAVITY` = `gemini-helium-medium`,
+  `ECO_MODEL_ANTIGRAVITY` = `gemini-helium-low`. Gemini Helium est sorti le
+  2026-12-18, en version stable, au prix de Gemini 4 Hydrogen, auquel il succède
+  (`aistudio.google.com/docs/changelog`). Un nom de base seul (`gemini-helium`)
+  est désormais accepté par agy, qui applique l'effort par défaut du serveur ;
+  aipmt le refuse toujours, pour que l'effort reste écrit.
+
+  Mesures du 2026-12-19 sur le README (61 677 caractères), par `banc.sh`,
+  modèles l'un après l'autre, quota lu avant et après chaque lot. Premier lot :
+  ja ×2 et hi ×1 ; second : hi ×4, sans `gemini-4-hydrogen-medium` :
+
+  | Modèle                     | Sans écart | Durée       | Fenêtre de 5 h, par traduction |
+  | -------------------------- | ---------- | ----------- | ------------------------------ |
+  | `gemini-helium-medium`     | 7/7        | 68 à 93 s   | 0,68 point (0,47 puis 0,84)    |
+  | `gemini-helium-low`        | 6/7        | 58 à 63 s   | 0,50 point (0,48 puis 0,51)    |
+  | `gemini-4-hydrogen-low`    | 7/7        | 66 à 80 s   | 0,67 point (0,70 puis 0,64)    |
+  | `gemini-4-hydrogen-medium` | 3/3        | 145 à 154 s | 1,33 point                     |
+
+  Critères écrits avant : structure identique, puis le moins de quota. Helium
+  medium prend moitié moins que Hydrogen medium. En éco, `gemini-helium-low` a
+  rendu un gras de différence (62≠61) une fois en hindi ; rejoué quatre fois, il
+  n'en a plus aucun. Limite : `/usage` se met à jour avec retard, et deux
+  lectures sans traduction entre elles ont différé de 0,7 point au plus ; l'écart
+  entre Helium low et medium reste donc une tendance, celui entre les deux
+  medium est net. Neon et Carbon, plus chers, n'ont pas été mesurés.
+
+  **Historique.** Catalogue relevé le 2026-11-15 sur agy 1.5.9 : `gemini-4-hydrogen-{xhigh,high,medium,low}`,
   `gemini-4-argon-{high,medium,low}`, `gemini-3.8-flash-{high,medium,low}`,
   `claude-opus-5-5-{high,medium,low}`, `claude-sonnet-5-5-{high,medium,low}`,
-  `gpt-oss-120b-medium` ; tous figurent dans `MODEL_TOKEN_LIMITS`. Gemini 3.7
+  `gpt-oss-120b-medium`. Gemini 3.7
   et 3.6 Flash, Gemini 3.1 Pro et les Claude 4.6, présents le 2026-09-26, en
   sont sortis ; Gemini 4 Carbon n'y est servi qu'avec une clé API. Un nom de
   base seul (`gemini-3.8-flash`, `gemini-4-hydrogen`) est refusé par agy :
   aipmt le refuse avant l'appel et propose `-medium` ou `-low`, qui existent
-  pour les trois familles Gemini. Défauts écrits en toutes lettres et jamais
-  alias de `DEFAULT_MODEL_GEMINI` : `DEFAULT_MODEL_ANTIGRAVITY` =
-  `gemini-3.8-flash-medium`, fixé par les mesures du 2026-09-26 (ci-dessous) ;
-  `ECO_MODEL_ANTIGRAVITY` = `gemini-3.8-flash-low` depuis le 2026-11-15.
+  pour toutes les familles Gemini. Défauts écrits en toutes lettres et jamais
+  alias de `DEFAULT_MODEL_GEMINI` ; ceux d'alors étaient
+  `gemini-3.8-flash-medium`, fixé par les mesures du 2026-09-26 (ci-dessous),
+  et `gemini-3.8-flash-low`, depuis le 2026-11-15.
   **L'éco précédent, `gemini-3.7-flash-low`, est refusé par agy** : dans la
   1.18.0, `--use_antigravity --eco` échouait avant le premier segment, agy
   répondant par la liste de ses modèles. Mesures du 2026-11-15 sur le README
@@ -337,10 +373,10 @@ l'agent était bien chargé (547 tokens d'entrée, un seul tour).
   sortie). Reste qu'il est un quart plus lent. `--reasoning_effort` : sans
   effet, avertissement.
 
-- **Quota** : trois groupes depuis Gemini 4 — « Gemini Models » (Gemini 4
-  Hydrogen et 3.8 Flash) et « Claude and GPT models », chacun avec une fenêtre
-  de 5 h et une hebdomadaire, et « Gemini 4 Argon », hebdomadaire seulement —,
-  lisibles gratuitement par
+- **Quota** : deux groupes le 2026-12-19 — « Gemini Models » (Neon, Carbon,
+  Helium, Hydrogen et les Orchestrator) et « Claude and GPT models » (Opus 5.5 et
+  Sonnet 5.5), chacun avec une fenêtre de 5 h et une hebdomadaire ; « Gemini 4
+  Argon », hebdomadaire, a disparu avec son modèle —, lisibles gratuitement par
   `agy -p /usage --output-format json` (`remaining_fraction`, `reset_time`).
   Texte officiel de `/usage` : le quota se décompte proportionnellement au coût
   des tokens, et la limite hebdomadaire dépend du palier de l'abonnement. Un

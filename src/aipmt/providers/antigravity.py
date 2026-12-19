@@ -40,28 +40,25 @@ from .base import (
 #
 # Identifiants écrits en toutes lettres, jamais alias de DEFAULT_MODEL_GEMINI :
 # le catalogue d'`agy models` n'est pas celui de l'API — l'effort de
-# raisonnement fait partie de l'identifiant, et `gemini-3.8-flash` seul y est
-# refusé.
+# raisonnement y fait partie de l'identifiant.
 #
-# Gemini 3.8 Flash, effort moyen. Mesuré le 2026-09-26 contre
-# `gemini-3.7-flash-medium`, le défaut précédent, sur un même lot (README en
-# anglais, japonais et hindi, CHANGELOG en hindi) : structure identique pour
-# les deux, 4,1 points de la fenêtre de 5 h contre 3,6, un quart plus lent, et
-# à la relecture de passages en anglais un texte un peu plus proche de la
-# source. Le raisonnement y pèse autant (63 % des tokens de sortie contre
-# 60 %) : les 79 % relevés sur une sonde isolée ne se retrouvent pas sur un
-# document.
-DEFAULT_MODEL_ANTIGRAVITY = "gemini-3.8-flash-medium"
+# Gemini Helium, effort moyen. agy a retiré Gemini 3.8 Flash de son catalogue :
+# `gemini-3.8-flash-medium`, le défaut depuis la 1.15.0, y est refusé (constaté
+# le 2026-12-19 sur agy 1.6.1), et `--use_antigravity` échouait avant le premier
+# segment. Mesuré ce jour-là sur le README en japonais et en hindi : structure
+# identique 7 fois sur 7, 0,68 point de la fenêtre de 5 h par traduction. À
+# effort égal, Gemini 4 Hydrogen, que Google lui donne pour prédécesseur, en
+# prend le double (1,33 point, 3 traductions) pour la même structure.
+DEFAULT_MODEL_ANTIGRAVITY = "gemini-helium-medium"
 
 
-# Gemini 3.8 Flash, effort bas : le seul palier sous le défaut depuis qu'agy a
-# retiré Gemini 3.7 Flash de son catalogue. Constaté le 2026-11-15 sur agy
-# 1.5.9 : `gemini-3.7-flash-low`, l'éco jusqu'à la 1.18.0, y est refusé, et
-# `--eco` échouait avant le premier segment. Mesuré ce jour-là sur le README en
-# japonais : 0,25 point de la fenêtre de 5 h contre 0,32 à l'effort moyen,
-# structure identique. Gemini 4 Hydrogen, l'autre famille du même quota, coûte
-# plus cher à effort égal : 0,50 point en `-low`, 0,95 en `-medium`.
-ECO_MODEL_ANTIGRAVITY = "gemini-3.8-flash-low"
+# Gemini Helium, effort bas : `gemini-3.8-flash-low`, l'éco précédent, est
+# refusé par agy comme le défaut d'alors. Mesuré le 2026-12-19 sur le même
+# README : 0,50 point de la fenêtre de 5 h par traduction, structure identique
+# 6 fois sur 7 — un gras de différence une fois en hindi, pas retrouvé en
+# quatre essais de plus. `gemini-4-hydrogen-low` n'a aucun écart sur 7, mais
+# coûte autant que le défaut (0,67 point).
+ECO_MODEL_ANTIGRAVITY = "gemini-helium-low"
 
 
 # Plafond par segment, démarrage compris : agy paie de 2 à 30 s d'appels réseau
@@ -273,10 +270,12 @@ _ANTIGRAVITY_HTTP_RETRY_REGEX = re.compile(r"\b(?:429|50[234])\b")
 _ANTIGRAVITY_MODEL_REGEX = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 
 
-# Nom de base sans effort (`gemini-3.8-flash`, `gemini-4-hydrogen`) : refusé
-# par agy, qui exige un suffixe. `-low` et `-medium` existent pour les trois
-# familles Gemini de son catalogue (relevé du 2026-11-15, agy 1.5.9).
-_ANTIGRAVITY_BARE_GEMINI_REGEX = re.compile(r"^gemini-[0-9.]+-(?:flash|hydrogen|argon)$")
+# Nom de base sans effort (`gemini-helium`, `gemini-4-hydrogen`) : refusé ici.
+# agy le refusait ; la 1.6.1 l'accepte et applique l'effort par défaut que le
+# serveur donne à la famille — un réglage qui changerait sans qu'on le voie.
+# `-low` et `-medium` existent pour les quatre familles Gemini de son catalogue
+# (relevé du 2026-12-19).
+_ANTIGRAVITY_BARE_GEMINI_REGEX = re.compile(r"^gemini-(?:4-(?:neon|carbon|hydrogen)|helium)$")
 
 
 # Répétitions bornées : `\d+` non ancré retentait à chaque position d'une
@@ -793,29 +792,21 @@ def _antigravity_check_platform():
 def _antigravity_warn_options(args):
     """--reasoning_effort n'a pas d'équivalent transmissible : l'effort fait
     partie de l'identifiant, et `--effort` combiné à un identifiant suffixé
-    contradictoire est refusé par agy. Claude et GPT-OSS puisent dans un quota
-    distinct et bien plus petit que celui des Gemini (mesuré : un appel y coûte
-    environ 1 % de la fenêtre de 5 heures, contre 0,05 % en Flash). Gemini 4
-    Argon a le sien, hebdomadaire seulement (mesuré le 2026-11-15 : le README
-    en japonais, 62 Ko, en a pris 1,35 %)."""
+    contradictoire est refusé par agy. Les Claude puisent dans un quota
+    distinct et bien plus petit que celui des Gemini (mesuré le 2026-09-26 : un
+    appel y coûte environ 1 % de la fenêtre de 5 heures, contre 0,05 % en
+    Flash)."""
     if getattr(args, "reasoning_effort", None):
         print(
             "⚠ --reasoning_effort est sans effet avec --use_antigravity : l'effort fait "
             f"partie du nom du modèle (ex. {DEFAULT_MODEL_ANTIGRAVITY}).",
             file=sys.stderr,
         )
-    if args.model.startswith(("claude-", "gpt-oss-")):
+    if args.model.startswith("claude-"):
         print(
             f"⚠ {args.model} puise dans le quota « Claude and GPT models » d'Antigravity, "
             "bien plus petit que celui des Gemini : environ 1 % de la fenêtre de 5 heures "
             "par appel mesuré.",
-            file=sys.stderr,
-        )
-    if args.model.startswith("gemini-4-argon"):
-        print(
-            f"⚠ {args.model} puise dans un quota hebdomadaire propre à Gemini 4 Argon, "
-            "sans fenêtre de 5 heures : environ 1,4 % de la semaine pour un document "
-            "de 62 Ko mesuré.",
             file=sys.stderr,
         )
 

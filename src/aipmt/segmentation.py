@@ -121,6 +121,10 @@ MODEL_TOKEN_LIMITS = {
     # Google Gemini — la limite d'input exacte est 1048576, pas 1000000.
     # gemini-2.0-* et gemini-3-pro-preview ont été arrêtés en 2026.
     # Gemini 4 : `inputTokenLimit` lu sur `GET /v1beta/models` le 2026-11-15.
+    # Helium (2026-12-18) et Neon : « 1M-token context window » sur leurs pages
+    # de aistudio.google.com/docs/models, relevées le 2026-12-19.
+    "gemini-helium": 1048576,
+    "gemini-4-neon": 1048576,
     "gemini-4-hydrogen": 1048576,
     "gemini-4-argon": 1048576,
     "gemini-4-carbon": 1048576,
@@ -137,28 +141,33 @@ MODEL_TOKEN_LIMITS = {
     "gemini-2.5-flash": 1048576,
     "gemini-2.5-flash-lite": 1048576,
     # Antigravity CLI (`agy models`, --use_antigravity) : l'effort de
-    # raisonnement fait partie de l'identifiant, et un nom de base seul y est
-    # refusé. Catalogue relevé le 2026-11-15 sur agy 1.5.9 : Gemini 3.7 et 3.6
-    # Flash, Gemini 3.1 Pro et les Claude 4.6 en sont sortis. Fenêtres de
-    # chaque famille côté API ; la segmentation plafonne à 16 000 caractères,
-    # elles ne comptent qu'en dessous.
+    # raisonnement fait partie de l'identifiant, et aipmt refuse un nom de base
+    # seul. Catalogue relevé le 2026-12-19 sur agy 1.6.1 : Gemini 3.8 Flash,
+    # Gemini 4 Argon et GPT-OSS en sont sortis, Helium, Neon et Carbon y sont
+    # entrés. Fenêtres de chaque famille côté API ; la segmentation plafonne à
+    # 16 000 caractères, elles ne comptent qu'en dessous. Les deux
+    # « Orchestrator » du catalogue, faits pour piloter des agents, n'y sont pas.
+    "gemini-helium-xhigh": 1048576,
+    "gemini-helium-high": 1048576,
+    "gemini-helium-medium": 1048576,
+    "gemini-helium-low": 1048576,
+    "gemini-4-neon-xhigh": 1048576,
+    "gemini-4-neon-high": 1048576,
+    "gemini-4-neon-medium": 1048576,
+    "gemini-4-neon-low": 1048576,
+    "gemini-4-carbon-high": 1048576,
+    "gemini-4-carbon-medium": 1048576,
+    "gemini-4-carbon-low": 1048576,
     "gemini-4-hydrogen-xhigh": 1048576,
     "gemini-4-hydrogen-high": 1048576,
     "gemini-4-hydrogen-medium": 1048576,
     "gemini-4-hydrogen-low": 1048576,
-    "gemini-4-argon-high": 1048576,
-    "gemini-4-argon-medium": 1048576,
-    "gemini-4-argon-low": 1048576,
-    "gemini-3.8-flash-high": 1048576,
-    "gemini-3.8-flash-medium": 1048576,
-    "gemini-3.8-flash-low": 1048576,
     "claude-opus-5-5-high": 1000000,
     "claude-opus-5-5-medium": 1000000,
     "claude-opus-5-5-low": 1000000,
     "claude-sonnet-5-5-high": 1000000,
     "claude-sonnet-5-5-medium": 1000000,
     "claude-sonnet-5-5-low": 1000000,
-    "gpt-oss-120b-medium": 131072,
 }
 
 
