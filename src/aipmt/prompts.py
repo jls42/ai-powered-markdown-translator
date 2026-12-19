@@ -1,9 +1,9 @@
 """Construction des instructions système envoyées au modèle.
 
-Contrat Markdown, préservation des placeholders, cohérence des ancres de
-titres, addenda pour le mode news et les écritures non latines. Le texte des
-prompts est un contrat mesuré : chaque règle a été ajoutée après un échec
-observé, et n'est pas reformulée sans contre-épreuve.
+Contrat Markdown, format des nombres, préservation des placeholders, cohérence
+des ancres de titres, addenda pour le mode news et les écritures non latines. Le
+texte des prompts est un contrat mesuré : chaque règle a été ajoutée après un
+échec observé, et n'est pas reformulée sans contre-épreuve.
 """
 
 from .markdown import (
@@ -31,8 +31,8 @@ def _build_base_markdown_prompt(args):
         "script only for code, URLs, anchors, product/model names, CLI flags, and unavoidable "
         "technical identifiers. "
         "For Markdown links [text](url), translate the visible link text and keep the URL unchanged. "
-        "For Markdown tables, preserve pipes, separator rows, alignment markers, numbers, units, "
-        "IDs, and model/product names; translate human-readable headers and cell labels. "
+        "For Markdown tables, preserve pipes, separator rows, alignment markers, numeric values, "
+        "units, IDs, and model/product names; translate human-readable headers and cell labels. "
         "Do NOT modify URLs, image paths, anchors, IDs, slugs, code blocks, inline code, "
         "template variables like {variable}, or placeholders. "
         "In YAML/TOML/JSON front matter, preserve keys, nesting, arrays, booleans, numbers, "
@@ -58,7 +58,7 @@ _MARKDOWN_TRANSLATION_CONTRACT = (
     "\n  ❌ WRONG: '--- ## My Heading' (collapsed on single line)"
     "\n  ✅ RIGHT: '---' on its own line, blank line, then '## My Heading' on its own line"
     "\n- Same rule for inline links: a markdown link `](url)` must NEVER be on the same line as a following heading."
-    "\n- In Markdown tables, preserve pipes, separator rows, alignment markers, numbers, units, IDs, and product/model names. Translate human-readable table headers and cell labels."
+    "\n- In Markdown tables, preserve pipes, separator rows, alignment markers, numeric values, units, IDs, and product/model names. Translate human-readable table headers and cell labels. Numbers in cells follow <number_format_contract>: keep the value, not the source separators."
     "\n- Keep technical terms, acronyms, brand names, programming jargon, and product names in their original language (do not translate them)."
     "\n- In front matter, translate only human-readable prose string values. Keep technical or structural fields unchanged: dates, slugs, paths, file references, tag arrays, ids, booleans, numbers, and identifier-like values. Update an existing locale/lang/language code to the target language; do not add one if absent."
     "\n</markdown_structure_rules>"
@@ -67,6 +67,30 @@ _MARKDOWN_TRANSLATION_CONTRACT = (
     "\nReturn ONLY the translated Markdown. No checklist, no commentary."
     "\n</final_checklist>"
     "\n</markdown_translation_contract>"
+)
+
+
+# Mesuré le 2026-12-18 avec gpt-6.2-sol (Codex, xhigh, --news) : « 120 000 » et
+# « 0,105 » restaient à la française dans les tableaux en en, zh, ja et ko, où la
+# prose était juste, et partout en hi et ar. Les deux consignes sur les tableaux
+# demandaient de préserver les « numbers » : elles préservent désormais la valeur.
+# Deux phrases viennent du même essai. Exiger les mêmes chiffres partout rendait
+# « 1,5 million » par « 1.5 百万 » au lieu de « 150 万 » ; laisser le choix des
+# unités rendait « 120 000 » par « 12万 », une conversion qu'aucun contrôle ne
+# vérifie. Les unités de la langue ne servent donc que si la source en emploie.
+_NUMBER_FORMAT_CONTRACT = (
+    "\n\n<number_format_contract>"
+    "\nWrite numbers the way the target language writes them, in prose AND in table cells. The VALUE never changes: only the decimal separator and the digit grouping follow the target language instead of the source language."
+    "\n- English, Chinese, Japanese, Korean, Arabic: `350,000` and `2.75`."
+    "\n- Hindi: `3,50,000` (Indian grouping) and `2.75`."
+    "\n- German, Spanish, Italian, Dutch, Portuguese, Romanian: `350.000` or `350 000`, and `2,75`."
+    "\n- French, Polish, Swedish: `350 000` and `2,75`."
+    "\n- Any other language: its own standard convention."
+    "\nA number the source writes in digits only stays in digits: change its separators, do not convert it to a counting unit (`350 000` never becomes `35万` or `3.5 लाख`)."
+    "\nOnly when the source itself uses a magnitude word (million, billion), use the counting unit a native writer would use, with the value exactly preserved: 2.75 million is `275 万` in Chinese, `275万` in Japanese, `275만` in Korean. Never a literal calque such as `2.75百万`."
+    "\nKeep the digits 0-9 and the same precision: never round, never convert a currency or a unit of measure."
+    "\nDo NOT reformat what only looks like a quantity: version numbers (`v3.11.2`), model or product names that contain or precede a number (the space in `Llama 3 405B` is not a thousands separator), identifiers, dates, years, code, URLs, and placeholders. A number written without any separator in the source stays without one."
+    "\n</number_format_contract>"
 )
 
 
@@ -122,6 +146,7 @@ def _build_system_instructions(args, is_translation_note):
     # traduisant uniquement le header et en laissant le body en source_lang
     # (cf. caveman EN→HI : header HI + body EN, détecté par la garde layer 2).
     base = _build_base_markdown_prompt(args) + _MARKDOWN_TRANSLATION_CONTRACT
+    base += _NUMBER_FORMAT_CONTRACT
     base += _PLACEHOLDER_PRESERVATION_CONTRACT
     base += _HEADING_ANCHOR_CONSISTENCY_CONTRACT
     base += _build_non_latin_script_addendum(args.target_lang)
