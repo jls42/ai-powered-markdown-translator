@@ -97,6 +97,14 @@ l'agent était bien chargé (547 tokens d'entrée, un seul tour).
   puis échec). `XDG_CONFIG_HOME` et ses sœurs n'y sont pas, si bien que tout
   chemin dérivé tombe dans le HOME privé. Vérifié de bout en bout : aucun
   fichier écrit dans `~/.gemini/antigravity-cli`.
+- **Marqueur de session** : quand la connexion passe en « session unifiée »
+  (vu le 2026-12-22, agy 1.6.1), agy pose un fichier vide,
+  `~/.gemini/antigravity-unified-session`, et ne lit plus le jeton du trousseau
+  sans lui. Un HOME privé neuf ne l'a pas : chaque appel échouait sur « agy
+  n'est pas connecté » alors que l'utilisateur l'était. Mesuré le 2026-12-23
+  avec la 1.6.2, même appel isolé : réponse rendue avec le fichier, 60 s
+  d'attente puis échec sans. `_antigravity_mirror_session_marker` en reporte la
+  seule présence, jamais le contenu.
 - **Agent confiné**, écrit dans le répertoire jetable :
   `.agents/agents/aipmt.md`, frontmatter `name`, `description`, `tools: []`,
   `excludeDefaultComponents: true`, `inheritCustomizations: false`, puis

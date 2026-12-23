@@ -720,6 +720,48 @@ class TestAntigravityPrivateDirectory(_AgyTestCase):
         self.assertFalse(os.path.exists(releve.base))
 
 
+class TestAntigravitySessionMarker(unittest.TestCase):
+    """Connexion passée en « session unifiée » : sans le marqueur dans le HOME
+    privé, agy ignorait le trousseau et chaque traduction échouait sur « agy
+    n'est pas connecté », alors que l'utilisateur l'était."""
+
+    def _fichiers_du_home_prive(self, contenu_du_marqueur):
+        """Monte un HOME d'utilisateur, avec ou sans marqueur, et relève les
+        fichiers du HOME privé d'un appel : chemin relatif -> contenu."""
+        with tempfile.TemporaryDirectory() as utilisateur:
+            gemini = os.path.join(utilisateur, ".gemini")
+            os.mkdir(gemini)
+            for nom, contenu in (
+                ("settings.json", "{}"),
+                ("antigravity-unified-session", contenu_du_marqueur),
+            ):
+                if contenu is not None:
+                    with open(os.path.join(gemini, nom), "w", encoding="utf-8") as f:
+                        f.write(contenu)
+            variables = {"HOME": utilisateur, "USERPROFILE": utilisateur}
+            with patch.dict(os.environ, variables), antigravity._antigravity_sandbox() as box:
+                prive = box.env["HOME"]
+                self.assertNotEqual(prive, utilisateur)
+                releve = {}
+                for dossier, _, noms in os.walk(prive):
+                    for nom in noms:
+                        chemin = os.path.join(dossier, nom)
+                        with open(chemin, encoding="utf-8") as f:
+                            releve[os.path.relpath(chemin, prive)] = f.read()
+                return releve
+
+    def test_marker_presence_is_mirrored_and_nothing_else(self):
+        attendu = {os.path.join(".gemini", "antigravity-unified-session"): ""}
+        self.assertEqual(self._fichiers_du_home_prive(""), attendu)
+
+    def test_marker_content_never_enters_the_private_home(self):
+        attendu = {os.path.join(".gemini", "antigravity-unified-session"): ""}
+        self.assertEqual(self._fichiers_du_home_prive("contenu à ne pas recopier"), attendu)
+
+    def test_without_marker_the_private_home_stays_empty(self):
+        self.assertEqual(self._fichiers_du_home_prive(None), {})
+
+
 class TestAntigravityOutputContract(_AgyTestCase):
     """Un code retour nul ne prouve rien : c'est l'objet JSON, `status`
     compris, puis le journal de l'appel qui font foi."""
