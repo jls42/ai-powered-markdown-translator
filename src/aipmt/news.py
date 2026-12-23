@@ -153,6 +153,43 @@ def _build_news_rules_other(args, target_flag, placeholder_example):
     )
 
 
+# Un article part en segments de 16 000 caractères, chacun traduit par un appel
+# séparé qui ne voit pas les autres : sans consigne, chaque segment choisissait son
+# registre ou sa variante. Constaté sur les veilles du 16 au 22/12/2026 traduites par
+# `gemini-4-hydrogen-high` : quatre pages en japonais ou en coréen mêlaient style
+# neutre et style poli, et une page portugaise le Brésil et le Portugal. Demander de
+# la cohérence n'y peut rien, il faut imposer le même choix à chaque appel. Réservé
+# au mode news : un README japonais ou brésilien garde le style de son projet.
+_NEWS_STYLE_RULES = {
+    "ja": (
+        "\nWrite ALL prose in the plain style (だ・である調): sentences end in だ, である, する, した or ている, NEVER in です, ます, ました or ません, including before が or ので in the middle of a sentence."
+        "\nException: the italic translation of a citation (line starting with `> 🇯🇵`) keeps the tone of its speaker."
+    ),
+    "ko": (
+        "\nWrite ALL prose in the plain declarative style (해라체): sentences end in -다 (한다, 했다, 이다, 있다), NEVER in -습니다, -ㅂ니다 or -요."
+        "\nException: the italic translation of a citation (line starting with `> 🇰🇷`) keeps the tone of its speaker."
+    ),
+    "pt": (
+        "\nWrite in European Portuguese (Portugal, 1990 spelling agreement), NEVER in Brazilian Portuguese, citations included."
+        "\nVocabulary: `utilizador` (not `usuário`), `ficheiro` (not `arquivo`), `aplicação` (not `aplicativo`), `equipa` (not `equipe`), `ecrã` (not `tela`), `treino` (not `treinamento`), `partilhar` (not `compartilhar`), `por predefinição` (not `por padrão`). `blog` stays `blog` (not `blogue`)."
+        "\nGrammar: `está a testar` (not `está testando`), `numa` (not `em uma`), European clitic placement, no `você`."
+        "\nOne billion (10^9) is `mil milhões`, never `bilhão`."
+    ),
+}
+
+
+def _build_news_style_rule(target_lang):
+    rule = _NEWS_STYLE_RULES.get(target_lang)
+    if not rule:
+        return ""
+    return (
+        f'\n\n<news_style_rule target="{target_lang}">'
+        "\nThis text may be one part of a longer article whose other parts are translated separately: this rule makes them read as one text. It covers paragraphs, lists, table cells and the front matter title and description."
+        f"{rule}"
+        "\n</news_style_rule>"
+    )
+
+
 _NEWS_FINAL_CHECKS = (
     "\n\n<news_final_checks>"
     "\nAdditional checks for news mode: every `<NEWSQUOTE` tag must be present in its original Latin form with the same id; the target flag emoji count must equal the citation count; no source flag (🇫🇷) remains anywhere."
@@ -167,7 +204,7 @@ def _build_news_addendum(args):
         rules = _build_news_rules_en(placeholder_example)
     else:
         rules = _build_news_rules_other(args, target_flag, placeholder_example)
-    return rules + _NEWS_FINAL_CHECKS
+    return rules + _build_news_style_rule(args.target_lang) + _NEWS_FINAL_CHECKS
 
 
 # News citation pattern: 1+ EN quote lines `> X` (excluding `> — attribution`)

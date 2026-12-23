@@ -120,5 +120,36 @@ class TestNumberFormatContract(unittest.TestCase):
         self.assertNotIn("number_format_contract", _instructions(is_translation_note=True))
 
 
+class TestNewsStyleRule(unittest.TestCase):
+    """Un segment ne voit pas les autres : le style doit être imposé, pas « cohérent »."""
+
+    def test_rule_names_the_expected_style(self):
+        for target_lang, expected in (
+            ("ja", ("だ・である調", "です", "ます")),
+            ("ko", ("해라체", "-습니다")),
+            ("pt", ("European Portuguese", "`utilizador`", "`mil milhões`", "`blog` stays")),
+        ):
+            with self.subTest(target_lang=target_lang):
+                text = _instructions(target_lang, news=True)
+                self.assertEqual(text.count(f'<news_style_rule target="{target_lang}">'), 1)
+                self.assertEqual(text.count("</news_style_rule>"), 1)
+                for fragment in expected:
+                    self.assertIn(fragment, text)
+
+    def test_rule_is_limited_to_news_and_to_the_languages_that_need_it(self):
+        for target_lang in TARGET_LANGS:
+            with self.subTest(target_lang=target_lang):
+                self.assertNotIn("news_style_rule", _instructions(target_lang, news=False))
+                if target_lang not in ("ja", "ko", "pt"):
+                    self.assertNotIn("news_style_rule", _instructions(target_lang, news=True))
+
+    def test_final_checks_stay_last(self):
+        for target_lang in ("ja", "ko", "pt"):
+            with self.subTest(target_lang=target_lang):
+                self.assertTrue(
+                    _instructions(target_lang, news=True).endswith("</news_final_checks>")
+                )
+
+
 if __name__ == "__main__":
     unittest.main()
