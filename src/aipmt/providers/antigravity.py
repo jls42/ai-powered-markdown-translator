@@ -19,6 +19,7 @@ import subprocess  # nosec B404 — pilote le CLI Antigravity, cf. _antigravity_
 import sys
 import tempfile
 from dataclasses import dataclass
+from pathlib import Path
 
 from .base import (
     _CliCallError,
@@ -359,8 +360,7 @@ def _antigravity_mirror_session_marker(home):
         return
     marker = os.path.join(home, *ANTIGRAVITY_SESSION_MARKER.split("/")[1:])
     os.makedirs(os.path.dirname(marker), exist_ok=True)
-    with open(marker, "w", encoding="utf-8"):
-        pass
+    Path(marker).touch()
 
 
 def _antigravity_agent_markdown(prompt):
