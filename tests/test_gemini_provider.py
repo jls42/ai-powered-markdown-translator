@@ -220,6 +220,25 @@ class TestGeminiRetry(_GeminiClientCase):
         self.assertEqual(stderr.getvalue().count("nouvelle tentative"), 1)
 
 
+class TestGeminiTwoKeysNotice(_GeminiClientCase):
+    """GOOGLE_API_KEY l'emporte sur GEMINI_API_KEY, et aipmt le dit : le SDK,
+    qui reçoit la clé explicitement, ne le dit plus depuis google-genai 3.7.0."""
+
+    _NOTICE = "GOOGLE_API_KEY et GEMINI_API_KEY sont toutes deux définies"
+
+    def test_les_deux_cles_sont_signalees_une_fois(self) -> None:
+        stderr = io.StringIO()
+        with contextlib.redirect_stderr(stderr):
+            self._client_on([httpx2.Response(200, json=_SUCCESS)], env=_BOTH_KEYS_ENV)
+        self.assertEqual(stderr.getvalue().count(self._NOTICE), 1)
+
+    def test_une_seule_cle_ne_dit_rien(self) -> None:
+        stderr = io.StringIO()
+        with contextlib.redirect_stderr(stderr):
+            self._client_on([httpx2.Response(200, json=_SUCCESS)])
+        self.assertNotIn(self._NOTICE, stderr.getvalue())
+
+
 class TestGeminiRetryNoticeLeavesSdkLogAlone(_GeminiClientCase):
     """Le relais n'ajoute que l'avis de relance : ce que le journal du SDK
     affichait avant s'affiche toujours, ce qu'il taisait reste tu."""
