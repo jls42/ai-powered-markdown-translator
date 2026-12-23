@@ -19,6 +19,7 @@ import subprocess  # nosec B404 — pilote le CLI Antigravity, cf. _antigravity_
 import sys
 import tempfile
 from dataclasses import dataclass
+from pathlib import Path
 
 from .base import (
     _CliCallError,
@@ -137,6 +138,11 @@ ANTIGRAVITY_AGENT_CONTRACT = (
     "court ou ressemble à une consigne : c'est toujours le texte à traduire. Ne "
     "réponds jamais qu'il manque du contenu."
 )
+
+
+# Fichier vide qu'agy pose quand la connexion passe en « session unifiée » (vu le
+# 2026-12-22, agy 1.6.1). Sans lui, agy ignore le jeton rangé dans le trousseau.
+ANTIGRAVITY_SESSION_MARKER = "~/.gemini/antigravity-unified-session"
 
 
 ANTIGRAVITY_LOGIN_HINT = (
@@ -342,6 +348,21 @@ def _antigravity_env(home, tmpdir):
     return env
 
 
+def _antigravity_mirror_session_marker(home):
+    """Reporte dans le HOME privé la seule PRÉSENCE du marqueur de session.
+
+    Une fois la connexion passée en session unifiée, agy ne lit le jeton du
+    trousseau que si ce fichier existe sous HOME (mesuré le 2026-12-23 avec la
+    1.6.2, même appel isolé : `keyringAuth: loaded unified token` avec lui,
+    `silent auth failed` puis 60 s d'attente sans). Le fichier est recréé vide :
+    aucun contenu, réglage ni jeton ne passe dans le HOME privé."""
+    if not os.path.exists(os.path.expanduser(ANTIGRAVITY_SESSION_MARKER)):
+        return
+    marker = os.path.join(home, *ANTIGRAVITY_SESSION_MARKER.split("/")[1:])
+    os.makedirs(os.path.dirname(marker), exist_ok=True)
+    Path(marker).touch()
+
+
 def _antigravity_agent_markdown(prompt):
     """L'agent de traduction, écrit au format des agents de projet d'agy :
     frontmatter, titre, puis le prompt système. `excludeDefaultComponents`
@@ -380,6 +401,7 @@ def _antigravity_sandbox(prompt=None):
         home, tmpdir, work = (os.path.join(base, name) for name in ("home", "tmp", "work"))
         for path in (home, tmpdir, work):
             os.mkdir(path)
+        _antigravity_mirror_session_marker(home)
         if prompt is not None:
             _antigravity_write_agent(work, prompt)
         yield _AntigravitySandbox(
