@@ -1,15 +1,15 @@
 """Construction des instructions système envoyées au modèle.
 
 Contrat Markdown, format des nombres, préservation des placeholders, cohérence
-des ancres de titres, addenda pour le mode news et les écritures non latines. Le
-texte des prompts est un contrat mesuré : chaque règle a été ajoutée après un
-échec observé, et n'est pas reformulée sans contre-épreuve.
+des ancres de titres, addenda pour le mode news, les écritures non latines et la
+variante du portugais. Le texte des prompts est un contrat mesuré : chaque règle
+a été ajoutée après un échec observé, et n'est pas reformulée sans contre-épreuve.
 """
 
 from .markdown import (
     _LANG_SCRIPT_NAMES,
 )
-from .news import _build_news_addendum
+from .news import _EUROPEAN_PORTUGUESE_RULE, _build_news_addendum
 
 
 def _build_translation_note_prompt(args):
@@ -137,6 +137,21 @@ def _build_non_latin_script_addendum(target_lang):
     )
 
 
+# « pt » ne dit pas quelle variante écrire, et le modèle choisit le Brésil. Mesuré le
+# 2026-12-24 avec gpt-6.2-sol (Codex, xhigh, sans --news) sur un article de 7 Ko : seize
+# tournures du Brésil et aucune du Portugal sans la règle, aucune du Brésil et douze du
+# Portugal avec elle. Seul le code exact `pt` est visé ; le mode news porte déjà la même
+# règle dans son addenda.
+def _build_portuguese_variant_addendum(args):
+    if args.target_lang != "pt" or args.news:
+        return ""
+    return (
+        '\n\n<target_variant_rule target="pt">'
+        f"{_EUROPEAN_PORTUGUESE_RULE}"
+        "\n</target_variant_rule>"
+    )
+
+
 def _build_system_instructions(args, is_translation_note):
     if is_translation_note:
         return _build_translation_note_prompt(args)
@@ -150,6 +165,7 @@ def _build_system_instructions(args, is_translation_note):
     base += _PLACEHOLDER_PRESERVATION_CONTRACT
     base += _HEADING_ANCHOR_CONSISTENCY_CONTRACT
     base += _build_non_latin_script_addendum(args.target_lang)
+    base += _build_portuguese_variant_addendum(args)
     if args.news:
         base += _build_news_addendum(args)
     return base
