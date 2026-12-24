@@ -1,4 +1,4 @@
-"""Format des nombres dans les instructions système.
+"""Format des nombres, style et variante de langue dans les instructions système.
 
 Un « 120 000 » français restait tel quel en chinois, en hindi ou en arabe,
 surtout dans les tableaux : deux consignes y demandaient de préserver les
@@ -17,6 +17,7 @@ from types import SimpleNamespace
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
 
 from aipmt import prompts
+from aipmt.news import _EUROPEAN_PORTUGUESE_RULE
 
 TARGET_LANGS = (
     "ar",
@@ -149,6 +150,32 @@ class TestNewsStyleRule(unittest.TestCase):
                 self.assertTrue(
                     _instructions(target_lang, news=True).endswith("</news_final_checks>")
                 )
+
+
+class TestPortugueseVariant(unittest.TestCase):
+    """« pt » ne nomme pas de variante : la règle impose celle du Portugal, dans tous les modes."""
+
+    def test_rule_is_sent_exactly_once_with_or_without_news(self):
+        for news in (False, True):
+            with self.subTest(news=news):
+                text = _instructions("pt", news)
+                self.assertEqual(text.count(_EUROPEAN_PORTUGUESE_RULE), 1)
+                self.assertEqual(text.count("European Portuguese"), 1)
+
+    def test_rule_has_its_own_block_outside_news(self):
+        block = '<target_variant_rule target="pt">'
+        self.assertEqual(_instructions("pt").count(block), 1)
+        self.assertTrue(_instructions("pt").endswith("</target_variant_rule>"))
+        self.assertNotIn(block, _instructions("pt", news=True))
+
+    def test_other_targets_never_receive_it(self):
+        """`pt-BR` compris : seul le code exact `pt` désigne le portugais du Portugal."""
+        for target_lang in (*TARGET_LANGS, "pt-BR"):
+            if target_lang == "pt":
+                continue
+            for news in (False, True):
+                with self.subTest(target_lang=target_lang, news=news):
+                    self.assertNotIn("European Portuguese", _instructions(target_lang, news))
 
 
 if __name__ == "__main__":

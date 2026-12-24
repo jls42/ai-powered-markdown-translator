@@ -24,7 +24,7 @@ un module plus HAUT dans le tableau, jamais l'inverse.
 | `guards.py`             | Gardes de sortie : langue détectée, extrait source verbatim, ratio, écriture cible ; graine langdetect                        |
 | `placeholders.py`       | Protection/restauration des blocs de code, code inline, URL, ancres, labels — et leurs validations                            |
 | `news.py`               | Mode `--news` : `<NEWSQUOTE id="N"/>`, drapeaux par langue, règles du prompt, style par langue et validations                 |
-| `prompts.py`            | Instructions système : contrat Markdown, format des nombres, placeholders, ancres, addenda news et écritures non latines      |
+| `prompts.py`            | Instructions système : contrat Markdown, format des nombres, placeholders, ancres, addenda news, écritures, portugais (pt-PT) |
 | `providers/base.py`     | Socle des CLI : sous-processus, secrets, back-off, erreurs, refus en CI                                                       |
 | `providers/<nom>.py`    | Un module par provider : `openai`, `mistral`, `anthropic`, `gemini`, `codex`, `grok`, `antigravity`, `opencode`, `openrouter` |
 | `providers/registry.py` | `_resolve_provider`, `_PROVIDER_LABELS`, `_dispatch_provider_call`, `_select_provider_client`, flags                          |
